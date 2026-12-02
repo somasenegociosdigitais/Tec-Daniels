@@ -13,7 +13,7 @@ export const ARTIGOS = [
     resumo: 'Litragem, local de instalação, mecânico ou digital, tipo de gás, pressão de água e marca: o guia completo para escolher, com fotos de instalações reais.',
     imagem: '/assets/obras/aquecedor-lorenzetti-lz1600de-instalado.jpeg',
     publicado: '2026-10-20',
-    atualizado: '2026-11-25',
+    atualizado: '2026-12-02',
     leitura: '8 min de leitura',
     sumario: [
       { id: 'litragem', nome: 'Litragem ideal' },
@@ -59,7 +59,7 @@ export const ARTIGOS = [
     resumo: 'O aquecedor Rinnai mostrou 11 ou 12 no visor e a água saiu fria? Veja as causas, o que você mesmo pode conferir e quando chamar a assistência.',
     imagem: '/assets/obras/aquecedor-rinnai-instalado.webp',
     publicado: '2026-10-20',
-    atualizado: '2026-11-16',
+    atualizado: '2026-12-02',
     leitura: '5 min de leitura',
     sumario: [
       { id: 'erro-11', nome: 'O que é o erro 11' },
@@ -144,7 +144,7 @@ export const ARTIGOS = [
     resumo: 'Abriu a água quente e o aquecedor não fez nada? Veja como descobrir se é pressão de água, pilha, energia, gás ou defeito interno.',
     imagem: '/assets/obras/aquecedor-lz750bp-antes-depois.webp',
     publicado: '2026-10-28',
-    atualizado: '2026-11-16',
+    atualizado: '2026-12-02',
     leitura: '6 min de leitura',
     sumario: [
       { id: 'como-liga', nome: 'Como o aquecedor liga' },
@@ -186,7 +186,7 @@ export const ARTIGOS = [
     resumo: 'A membrana da válvula de água é a peça que mais estraga nos aquecedores mecânicos. Veja os sinais, por que ela resseca e como é a troca.',
     imagem: '/assets/obras/aquecedor-rinnai-instalado.webp',
     publicado: '2026-10-28',
-    atualizado: '2026-11-12',
+    atualizado: '2026-12-02',
     leitura: '5 min de leitura',
     sumario: [
       { id: 'o-que-e', nome: 'O que é o diafragma' },
@@ -229,7 +229,7 @@ export const ARTIGOS = [
     resumo: 'Apareceu água embaixo do aquecedor? Veja o que fazer na hora, como descobrir de onde vem o vazamento e quando o conserto compensa.',
     imagem: '/assets/obras/aquecedor-lorenzetti-lz1600n-banheiro-instalado.webp',
     publicado: '2026-10-28',
-    atualizado: '2026-11-12',
+    atualizado: '2026-12-02',
     leitura: '5 min de leitura',
     sumario: [
       { id: 'primeiro', nome: 'O que fazer na hora' },
@@ -271,7 +271,7 @@ export const ARTIGOS = [
     resumo: 'O aquecedor Lorenzetti digital mostrou um código no display e apitou? Veja o que significa cada erro, de E1 a E8, o que você pode fazer e quando chamar o técnico.',
     imagem: '/assets/obras/troca-aquecedor-depois-lorenzetti-lz1600de.webp',
     publicado: '2026-11-09',
-    atualizado: '2026-11-25',
+    atualizado: '2026-12-02',
     leitura: '4 min de leitura',
     sumario: [
       { id: 'o-que-fazer', nome: 'O que fazer assim que aparecer um código' },
@@ -317,7 +317,7 @@ export const ARTIGOS = [
     resumo: 'O aquecedor a gás apaga no meio do banho quando falta vazão de água ou gás, ou quando um sensor de segurança corta a chama. Veja as 7 causas, o que testar em casa e quando chamar o técnico.',
     imagem: '/assets/obras/chamine-rinnai-duto-novo-depois.webp',
     publicado: '2026-11-16',
-    atualizado: '2026-11-25',
+    atualizado: '2026-12-02',
     leitura: '8 min de leitura',
     sumario: [
       { id: 'qual-caso', nome: 'Não liga, não esquenta ou apaga' },
@@ -370,7 +370,7 @@ export const ARTIGOS = [
     resumo: 'A chaminé certa tem o diâmetro da saída do aparelho, de 60 a 130 mm conforme o modelo, e respeita o comprimento e as curvas do manual. Veja as medidas por modelo, o que conferir no kit e quando trocar.',
     imagem: '/assets/obras/chamine-rinnai-duto-novo-depois.webp',
     publicado: '2026-11-25',
-    atualizado: '2026-11-25',
+    atualizado: '2026-12-02',
     leitura: '8 min de leitura',
     sumario: [
       { id: 'diametro', nome: 'Diâmetro por modelo' },
