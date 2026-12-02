@@ -358,6 +358,13 @@ a:hover{color:var(--accent-strong)}
 .texto-e-lista{display:grid;gap:var(--sp-10);align-items:start}
 @media (min-width:901px){.texto-e-lista{grid-template-columns:1.25fr .75fr}}
 .prosa__nota{padding-top:var(--sp-1);border-top:var(--bw-hair) solid var(--border-hairline)}
+/* Seções extras (pergunta à esquerda, resposta à direita; empilha no celular) */
+.secoes-extras{display:flex;flex-direction:column;gap:var(--sp-8)}
+.secoes-extras__item{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:var(--sp-5) var(--sp-9);align-items:start}
+.secoes-extras__item + .secoes-extras__item{padding-top:var(--sp-8);border-top:var(--bw-hair) solid var(--border-hairline)}
+.secoes-extras__item h2{margin:0;max-width:22ch}
+.secoes-extras .prosa ul,.secoes-extras .prosa ol{margin:0;padding-left:1.25em;display:flex;flex-direction:column;gap:var(--sp-2)}
+@media (max-width:860px){.secoes-extras__item{grid-template-columns:1fr}.secoes-extras__item h2{max-width:none}}
 .lista-cartao{background:var(--surface-card);border:var(--bw-hair) solid var(--border-hairline);border-radius:var(--r-md);box-shadow:var(--shadow-card);padding:var(--sp-6);align-self:start}
 .lista-cartao ul{list-style:none;margin:var(--sp-4) 0 0;padding:0;display:flex;flex-direction:column;gap:var(--sp-3)}
 .lista-cartao li{display:flex;gap:10px;font-size:var(--fs-sm);line-height:1.4;align-items:flex-start}

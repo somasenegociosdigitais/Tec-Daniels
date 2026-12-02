@@ -1134,11 +1134,27 @@
           },
           {
             "q": "Senti cheiro de gás no apartamento. O que faço?",
-            "a": "Feche o registro geral, abra portas e janelas, não acione interruptores e não use chama. Depois chame um técnico para localizar a origem com detector de gás e teste de pressão."
+            "a": "Não acenda nem apague luzes e não use chama. Abra portas e janelas, feche o registro de gás se ele estiver em local seguro e de fácil acesso e saia do imóvel. Do lado de fora, ligue para a emergência da concessionária, no número que vem na conta de gás, ou para o Corpo de Bombeiros, no 193. Não tente achar o vazamento por conta própria. Com a situação controlada, o técnico localiza a origem com detector de gás e teste de pressão."
           },
           {
             "q": "O laudo de estanqueidade serve para o condomínio?",
             "a": "Sim. Fazemos o teste com manômetro, registramos a pressão inicial e a final e emitimos o laudo assinado, que pode ser pedido pela administradora do condomínio ou pela concessionária."
+          },
+          {
+            "q": "Bombeiro gasista e gasista são a mesma coisa?",
+            "a": "Sim. Bombeiro gasista é outro nome para o técnico que trabalha na rede de gás: tubulação, registros, ligação de fogão e de aquecedor e teste de estanqueidade."
+          },
+          {
+            "q": "Precisa quebrar a parede para consertar a tubulação de gás?",
+            "a": "Nem sempre. Planejamos o trajeto para reduzir a quebra e, em alguns vazamentos, a aplicação de resina pode evitar a abertura da parede. Quando a instalação permite, o novo trecho pode ficar aparente, em cobre."
+          },
+          {
+            "q": "Vocês ligam fogão novo na Tijuca?",
+            "a": "Sim. Instalamos fogão de piso, cooktop e forno embutido no gás encanado ou no botijão, com teste de vazamento no final. Se o aparelho veio regulado para outro tipo de gás, fazemos a conversão, desde que o modelo permita."
+          },
+          {
+            "q": "O serviço de gasista tem garantia?",
+            "a": "Sim. O serviço tem 90 dias de garantia."
           }
         ],
         "atualizado": "2026-12-02",
@@ -1154,6 +1170,37 @@
           "Andaraí",
           "Grajaú",
           "Vila Isabel"
+        ],
+        "secoes": [
+          {
+            "h2": "Como é o teste de estanqueidade com laudo para o condomínio?",
+            "ps": [
+              "O teste de estanqueidade mostra se a rede de gás do apartamento mantém a pressão sem perda. Usamos manômetro calibrado, registramos a pressão inicial e a final e entregamos o laudo assinado ao fim da visita.",
+              "Se a rede for reprovada, localizamos o ponto de vazamento e apresentamos o orçamento do reparo na mesma visita. Depois do reparo, o teste é refeito e o laudo sai com o resultado do serviço executado.",
+              "Recebeu um comunicado da administradora? Mande uma foto pelo WhatsApp antes da visita. Assim o técnico já sabe o que o condomínio está pedindo."
+            ]
+          },
+          {
+            "h2": "Cobre ou resina: como é o reparo da rede de gás em prédio antigo?",
+            "ps": [
+              "Quando o trecho de ferro galvanizado está comprometido, a troca por cobre renova essa parte da rede. Antes de começar, avaliamos o caminho da nova tubulação para reduzir a quebra de parede.",
+              "A resina faz a vedação por dentro da tubulação embutida e é indicada para microfissuras e porosidade. Vazamento em conexão ou rede muito comprometida pode exigir reparo pontual ou substituição. Por isso avaliamos a rede antes de indicar um caminho ou outro.",
+              "Nos dois casos, o serviço termina com novo teste de estanqueidade e laudo."
+            ]
+          },
+          {
+            "h2": "O que mandar pelo WhatsApp para agilizar o atendimento na Tijuca?",
+            "lista": [
+              "O motivo do chamado: laudo pedido pelo condomínio, reforma, fogão novo ou suspeita de vazamento.",
+              "Fotos do ponto de gás, do registro e do aparelho.",
+              "Foto da etiqueta do fogão, com o modelo e o tipo de gás.",
+              "O comunicado da administradora, se houver.",
+              "O bairro e o tipo de imóvel: apartamento, casa ou condomínio."
+            ],
+            "depois": [
+              "Se o motivo for cheiro de gás, cuide primeiro da segurança. Veja <a href=\"/blog/cheiro-de-gas-em-casa/\">o que fazer ao sentir cheiro de gás em casa</a>."
+            ]
+          }
         ]
       },
       "gasista-copacabana": {
@@ -1202,6 +1249,22 @@
           {
             "q": "Vocês emitem nota fiscal e laudo para o condomínio?",
             "a": "Sim. Emitimos nota fiscal e, nos serviços de rede de gás, o laudo do que foi executado, para o morador entregar à administradora."
+          },
+          {
+            "q": "Senti cheiro de gás no apartamento. O que faço?",
+            "a": "Não acenda nem apague luzes e não use chama. Abra portas e janelas, feche o registro de gás se ele estiver em local seguro e de fácil acesso e saia do imóvel. Do lado de fora, ligue para a emergência da concessionária, no número que vem na conta de gás, ou para o Corpo de Bombeiros, no 193. Não tente achar o vazamento por conta própria. Com a situação controlada, o técnico localiza a origem com detector de gás e teste de pressão."
+          },
+          {
+            "q": "O teste de estanqueidade é feito na hora?",
+            "a": "Sim. O teste é realizado durante a visita e, ao final, você recebe o laudo assinado com os registros da pressão inicial e da final."
+          },
+          {
+            "q": "E se a rede de gás for reprovada no teste?",
+            "a": "Localizamos o ponto de vazamento e apresentamos o orçamento do reparo na mesma visita. Quando o caso permite, a aplicação de resina pode evitar a quebra da parede."
+          },
+          {
+            "q": "O serviço de gasista tem garantia?",
+            "a": "Sim. O serviço tem 90 dias de garantia."
           }
         ],
         "atualizado": "2026-12-02",
@@ -1217,6 +1280,36 @@
           "Laranjeiras",
           "Ipanema",
           "Leblon"
+        ],
+        "secoes": [
+          {
+            "h2": "Vocês fazem o teste de estanqueidade do prédio inteiro em Copacabana?",
+            "ps": [
+              "Sim. Além do apartamento avulso, atendemos o condomínio inteiro: organizamos o atendimento por unidade e entregamos um relatório consolidado para a administradora.",
+              "Antes de agendar, mande pelo WhatsApp o comunicado ou o pedido da administradora. Com ele em mãos, combinamos as datas e o que precisa constar no laudo."
+            ]
+          },
+          {
+            "h2": "Cheiro de gás no apartamento: o que fazer antes de o gasista chegar?",
+            "ordenada": true,
+            "lista": [
+              "Não acenda nem apague luzes e não use chama.",
+              "Abra portas e janelas.",
+              "Feche o registro de gás, se ele estiver em local seguro e de fácil acesso.",
+              "Saia do apartamento com as pessoas e os animais.",
+              "Do lado de fora, ligue para a emergência da concessionária, no número que vem na conta de gás, ou para o Corpo de Bombeiros, no 193."
+            ],
+            "depois": [
+              "Não tente achar o vazamento por conta própria. Com a situação controlada, localizamos a origem com detector de gás e teste de pressão e apresentamos o orçamento antes do reparo. O passo a passo completo está no guia <a href=\"/blog/cheiro-de-gas-em-casa/\">o que fazer ao sentir cheiro de gás em casa</a>."
+            ]
+          },
+          {
+            "h2": "Reforma de cozinha em Copacabana: como mudar o ponto de gás?",
+            "ps": [
+              "Na reforma, o fogão pode mudar de parede ou o cooktop ir para uma bancada. Refazemos o trecho de tubulação até a nova posição, em cobre embutido ou aparente, com o menor trecho e a menor quebra possível, e lacramos o ponto antigo com segurança.",
+              "Vale chamar o gasista antes de fechar a bancada e o revestimento: com a cozinha aberta, fica mais simples definir o trajeto. O serviço termina com teste de estanqueidade e laudo do trecho executado."
+            ]
+          }
         ]
       },
       "gasista-barra-da-tijuca": {
@@ -1265,6 +1358,22 @@
           {
             "q": "Quanto custa o gasista na Barra da Tijuca?",
             "a": "A visita técnica com diagnóstico custa R$ 160 e não é cobrada se você aprovar o orçamento e o serviço for executado na mesma visita. O valor do serviço depende do que precisa ser feito e é fechado antes da execução."
+          },
+          {
+            "q": "Precisa quebrar a parede para mudar o ponto de gás?",
+            "a": "Nem sempre. Quando a instalação permite, usamos tubulação aparente em cobre. Se for necessário embutir, planejamos o trajeto para reduzir a quebra."
+          },
+          {
+            "q": "O que acontece com o ponto de gás antigo?",
+            "a": "O ponto antigo é lacrado com segurança e incluído no teste de estanqueidade realizado depois do remanejamento."
+          },
+          {
+            "q": "Posso ligar cooktop e forno embutido no mesmo ponto de gás?",
+            "a": "Pode, desde que a instalação permita uma derivação adequada e haja um registro para cada aparelho. Avaliamos o ponto antes da execução."
+          },
+          {
+            "q": "Senti cheiro de gás no apartamento. O que faço?",
+            "a": "Não acenda nem apague luzes e não use chama. Abra portas e janelas, feche o registro de gás se ele estiver em local seguro e de fácil acesso e saia do imóvel. Do lado de fora, ligue para a emergência da concessionária, no número que vem na conta de gás, ou para o Corpo de Bombeiros, no 193. Não tente achar o vazamento por conta própria. Com a situação controlada, o técnico localiza a origem com detector de gás e teste de pressão."
           }
         ],
         "atualizado": "2026-12-02",
@@ -1278,6 +1387,29 @@
           "Península",
           "Barra Bonita",
           "Itanhangá"
+        ],
+        "secoes": [
+          {
+            "h2": "Em que momento da reforma chamar o gasista?",
+            "ps": [
+              "Vale chamar o gasista antes de fechar a bancada, o revestimento e a marcenaria. Com a cozinha ainda aberta, definimos o trajeto da tubulação com o menor trecho e a menor quebra possível.",
+              "Mande pelo WhatsApp fotos do ponto de gás atual e da nova posição do fogão ou do cooktop, com a distância aproximada entre os dois. O valor depende dessa distância e da forma de instalação, embutida ou aparente, e o orçamento é fechado na visita."
+            ]
+          },
+          {
+            "h2": "Tubulação de gás embutida ou aparente: qual usar na reforma?",
+            "ps": [
+              "Quando a instalação permite, a tubulação aparente em cobre evita a quebra da parede. Se for necessário embutir, planejamos o trajeto para reduzir a quebra. A escolha depende do trajeto e das condições da instalação e é definida na visita.",
+              "Nos dois casos, o ponto antigo é lacrado com segurança e entra no teste de estanqueidade feito no final."
+            ]
+          },
+          {
+            "h2": "O condomínio da Barra pede laudo depois da obra?",
+            "ps": [
+              "Todo remanejamento termina com teste de estanqueidade e laudo assinado do trecho executado. Para a administradora, emitimos também a nota fiscal do serviço.",
+              "Se o condomínio tiver regras para obra, como horário permitido ou documento exigido, envie antes pelo WhatsApp para combinarmos o atendimento."
+            ]
+          }
         ]
       },
       "gasista-recreio": {
@@ -1326,6 +1458,22 @@
           {
             "q": "Quanto custa o gasista no Recreio?",
             "a": "A visita técnica com diagnóstico custa R$ 160 e não é cobrada se você aprovar o orçamento e o serviço for executado na mesma visita. O valor do serviço depende do que precisa ser feito e é fechado antes da execução."
+          },
+          {
+            "q": "Senti cheiro de gás em casa. O que faço?",
+            "a": "Não acenda nem apague luzes e não use chama. Abra portas e janelas, feche o registro de gás se ele estiver em local seguro e de fácil acesso e saia do imóvel. Do lado de fora, ligue para a emergência da concessionária, no número que vem na conta de gás, ou para o Corpo de Bombeiros, no 193. Não tente achar o vazamento por conta própria. Com a situação controlada, o técnico localiza a origem com detector de gás e teste de pressão."
+          },
+          {
+            "q": "Precisa quebrar a parede para trocar a tubulação de gás?",
+            "a": "Nem sempre. Planejamos o trajeto para reduzir a quebra e, quando a instalação permite, usamos tubulação aparente em cobre. Em alguns vazamentos, a aplicação de resina pode evitar a abertura da parede."
+          },
+          {
+            "q": "A troca de registro ou de tubulação tem laudo?",
+            "a": "Sim. Depois do serviço, fazemos o teste de estanqueidade e emitimos o laudo do que foi executado."
+          },
+          {
+            "q": "Quanto custa converter o fogão no Recreio?",
+            "a": "A mão de obra da conversão custa R$ 220, do botijão para o gás encanado ou do encanado para o botijão. O material de instalação, como mangueira e registro, é orçado na visita, antes do serviço."
           }
         ],
         "atualizado": "2026-12-02",
@@ -1340,6 +1488,33 @@
           "Pontal",
           "Vargem Pequena",
           "Vargem Grande"
+        ],
+        "secoes": [
+          {
+            "h2": "Quais sinais mostram que o registro ou a tubulação de gás pedem avaliação?",
+            "lista": [
+              "Ferrugem ou oxidação visível no registro, em conexões ou em trechos aparentes.",
+              "Registro duro, emperrado ou que não fecha por completo.",
+              "Cheiro de gás, mesmo fraco e só de vez em quando."
+            ],
+            "depois": [
+              "Esses sinais não confirmam um vazamento, mas pedem avaliação. O detector de gás e o teste de pressão mostram se há perda e em que ponto."
+            ]
+          },
+          {
+            "h2": "Como é a troca de um trecho da tubulação de gás?",
+            "ps": [
+              "Primeiro avaliamos o caminho da nova tubulação, para reduzir a quebra de parede. Depois instalamos o novo trecho em cobre, pressurizamos a rede e fazemos o teste de estanqueidade antes de liberar o uso.",
+              "Quando o vazamento está em tubulação embutida e o caso permite, avaliamos a <a href=\"/aplicacao-de-resina-em-tubulacao/\">aplicação de resina</a> como alternativa à quebra. O orçamento é apresentado antes do serviço."
+            ]
+          },
+          {
+            "h2": "Casa com botijão ou apartamento com gás encanado: vocês atendem os dois?",
+            "ps": [
+              "Sim. Ligamos fogão de piso, cooktop e forno embutido no gás encanado ou no botijão, com mangueira e registro adequados a cada tipo de gás e teste de vazamento no final.",
+              "Se o aparelho veio regulado para o outro gás, fazemos a <a href=\"/conversao-de-fogao/\">conversão do fogão</a> nos dois sentidos, desde que o modelo permita. A mão de obra da conversão custa R$ 220."
+            ]
+          }
         ]
       },
       "gasista-botafogo": {
@@ -1379,7 +1554,7 @@
           },
           {
             "q": "Meu fogão é de botijão e o apartamento tem gás encanado. Preciso trocar o fogão?",
-            "a": "Não. A conversão adapta o próprio aparelho ao gás de rua, com a troca dos injetores e a regulagem da chama. Custa R$ 220 de mão de obra."
+            "a": "Não, desde que o modelo permita a conversão. Ela adapta o próprio aparelho ao gás de rua, com a troca dos injetores e a regulagem da chama. A mão de obra custa R$ 220."
           },
           {
             "q": "Em quanto tempo o gasista chega em Botafogo?",
@@ -1388,6 +1563,22 @@
           {
             "q": "Quanto custa o gasista em Botafogo?",
             "a": "A visita técnica com diagnóstico custa R$ 160 e não é cobrada se você aprovar o orçamento e o serviço for executado na mesma visita. O valor do serviço depende do que precisa ser feito e é fechado antes da execução."
+          },
+          {
+            "q": "Posso ligar cooktop e forno no mesmo ponto de gás?",
+            "a": "Pode, desde que a instalação permita uma derivação adequada e haja um registro para cada aparelho. Avaliamos o ponto antes da execução."
+          },
+          {
+            "q": "A conversão do fogão é feita na hora?",
+            "a": "Na maioria dos casos, a conversão é concluída na própria visita, com teste de vazamento e regulagem da chama."
+          },
+          {
+            "q": "Senti cheiro de gás perto do fogão. O que faço?",
+            "a": "Não acenda nem apague luzes e não use chama. Abra portas e janelas, feche o registro de gás se ele estiver em local seguro e de fácil acesso e saia do imóvel. Do lado de fora, ligue para a emergência da concessionária, no número que vem na conta de gás, ou para o Corpo de Bombeiros, no 193. Não tente achar o vazamento por conta própria. Com a situação controlada, o técnico localiza a origem com detector de gás e teste de pressão."
+          },
+          {
+            "q": "Vocês emitem nota fiscal e laudo para o condomínio?",
+            "a": "Sim. Emitimos nota fiscal e, nos serviços de rede de gás, o laudo do que foi executado, para o morador entregar à administradora."
           }
         ],
         "atualizado": "2026-12-02",
@@ -1399,6 +1590,37 @@
           "Botafogo",
           "Flamengo",
           "Laranjeiras"
+        ],
+        "secoes": [
+          {
+            "h2": "Como é feita a ligação do fogão ou do cooktop no gás encanado?",
+            "ordenada": true,
+            "lista": [
+              "Conferimos o ponto de gás e o tipo de gás para o qual o aparelho veio regulado.",
+              "Instalamos mangueira e registro adequados ao gás de rua.",
+              "Se o aparelho veio regulado para botijão, trocamos os injetores, desde que o modelo permita a conversão.",
+              "Regulamos a chama de cada boca e do forno.",
+              "Terminamos com teste de vazamento na ligação."
+            ],
+            "depois": [
+              "Cooktop e forno podem usar o mesmo ponto, desde que a instalação permita uma derivação adequada e haja um registro para cada aparelho. Avaliamos o ponto antes de executar."
+            ]
+          },
+          {
+            "h2": "Quanto custa converter o fogão de botijão para gás encanado?",
+            "ps": [
+              "A mão de obra da conversão custa R$ 220. O material de instalação, como mangueira e registro, não está incluído nesse valor e é orçado na visita, antes do serviço.",
+              "Na conversão, trocamos os injetores de cada boca e do forno pelos de gás natural, ajustamos a entrada de ar e regulamos a chama, que deve ficar azul e estável. Na maioria dos casos, o serviço é concluído na própria visita.",
+              "Para adiantar, mande pelo WhatsApp uma foto da etiqueta do fogão. Ela mostra o modelo e o tipo de gás do aparelho."
+            ]
+          },
+          {
+            "h2": "Cheiro de gás perto do fogão: o que pode ser?",
+            "ps": [
+              "O vazamento pode estar na ligação do fogão, no registro, na tubulação ou no aquecedor. Por isso a origem precisa ser localizada antes do reparo: verificamos cada ponto com detector de gás e teste de pressão e só então apresentamos o orçamento.",
+              "Enquanto o técnico não chega, não use o fogão, abra as janelas e feche o registro se for seguro. Se o cheiro estiver forte, saia do apartamento e veja <a href=\"/blog/cheiro-de-gas-em-casa/\">o que fazer ao sentir cheiro de gás em casa</a>."
+            ]
+          }
         ]
       },
       "instalacao-de-gas-encanado": {
@@ -1439,7 +1661,7 @@
           },
           {
             "q": "Meu fogão é de botijão. Funciona no gás encanado?",
-            "a": "Funciona depois da conversão, que troca os injetores e regula a chama para o gás natural. Não é preciso comprar outro fogão. A conversão custa R$ 220 de mão de obra."
+            "a": "Funciona depois da conversão, que troca os injetores e regula a chama para o gás natural, desde que o modelo permita. Não é preciso comprar outro fogão. A mão de obra da conversão custa R$ 220."
           },
           {
             "q": "Precisa quebrar a parede para instalar gás encanado?",
@@ -1452,9 +1674,58 @@
           {
             "q": "Vocês instalam gás encanado em apartamento?",
             "a": "Sim. Atendemos apartamento, casa, condomínio e ponto comercial no Rio de Janeiro, no Grande Rio e na Baixada Fluminense."
+          },
+          {
+            "q": "Qual material é usado na tubulação de gás?",
+            "a": "Em instalação nova, usamos cobre, conforme a especificação do projeto e da instalação."
+          },
+          {
+            "q": "Vocês ligam o aquecedor a gás na rede nova?",
+            "a": "Sim. Criamos o ponto de gás do aquecedor e fazemos a ligação do aparelho. Se você ainda vai comprar o aquecedor, dimensionamos o modelo pelo número de pontos de água usados ao mesmo tempo."
+          },
+          {
+            "q": "Posso ligar cooktop e forno no mesmo ponto de gás?",
+            "a": "Pode, desde que a instalação permita uma derivação adequada e haja um registro para cada aparelho. Avaliamos o ponto antes da execução."
+          },
+          {
+            "q": "A instalação de gás encanado tem garantia?",
+            "a": "Sim. O serviço tem 90 dias de garantia."
           }
         ],
-        "atualizado": "2026-12-02"
+        "atualizado": "2026-12-02",
+        "secoes": [
+          {
+            "h2": "Como é feita a instalação de gás encanado, passo a passo?",
+            "ordenada": true,
+            "lista": [
+              "Visita técnica: levantamos o trajeto do medidor até os pontos, a metragem e os aparelhos que serão ligados.",
+              "Orçamento fechado, apresentado antes do serviço.",
+              "Instalação da tubulação em cobre, embutida ou aparente, com um registro para cada aparelho.",
+              "Ligação do fogão, do cooktop e do aquecedor, com conversão do fogão quando necessário.",
+              "Teste de estanqueidade e laudo assinado do serviço executado."
+            ]
+          },
+          {
+            "h2": "Tubulação de gás embutida ou aparente: qual escolher?",
+            "ps": [
+              "Quando a instalação permite, a tubulação aparente em cobre evita a quebra da parede. Se for necessário embutir, planejamos o trajeto para reduzir a quebra.",
+              "A escolha depende do trajeto e das condições do imóvel e é definida na visita. Nos dois casos, a rede só é liberada depois do teste de estanqueidade."
+            ]
+          },
+          {
+            "h2": "O que mandar pelo WhatsApp para pedir o orçamento?",
+            "lista": [
+              "Fotos do medidor de gás e dos locais onde ficarão os pontos.",
+              "Os aparelhos que serão ligados: fogão, cooktop, forno ou aquecedor.",
+              "A distância aproximada do medidor até a cozinha e a área de serviço.",
+              "Foto da etiqueta do fogão, com o modelo e o tipo de gás.",
+              "O bairro e o tipo de imóvel: apartamento, casa ou ponto comercial."
+            ],
+            "depois": [
+              "Com essas informações, a visita rende mais. O valor é fechado no local, depois do levantamento."
+            ]
+          }
+        ]
       }
     },
     "SINAIS": {
@@ -1858,7 +2129,7 @@
         {
           "icon": "wind",
           "title": "Cheiro de gás no apartamento",
-          "t": "Feche o registro geral, abra as janelas e chame um técnico para localizar a origem."
+          "t": "Abra as janelas, feche o registro se for seguro e saia do ambiente. Depois, o técnico localiza a origem com detector."
         },
         {
           "icon": "file-check",
@@ -1890,7 +2161,7 @@
         {
           "icon": "wind",
           "title": "Cheiro de gás",
-          "t": "Feche o registro geral, abra as janelas e chame um técnico para localizar a origem."
+          "t": "Abra as janelas, feche o registro se for seguro e saia do ambiente. Depois, o técnico localiza a origem com detector."
         },
         {
           "icon": "wrench",
@@ -1917,7 +2188,7 @@
         {
           "icon": "wind",
           "title": "Cheiro de gás",
-          "t": "Feche o registro geral, abra as janelas e chame um técnico para localizar a origem."
+          "t": "Abra as janelas, feche o registro se for seguro e saia do ambiente. Depois, o técnico localiza a origem com detector."
         }
       ],
       "gasista-recreio": [
@@ -1929,7 +2200,7 @@
         {
           "icon": "wind",
           "title": "Cheiro de gás",
-          "t": "Feche o registro geral, abra as janelas e chame um técnico para localizar a origem."
+          "t": "Abra as janelas, feche o registro se for seguro e saia do ambiente. Depois, o técnico localiza a origem com detector."
         },
         {
           "icon": "flame",
@@ -1956,7 +2227,7 @@
         {
           "icon": "wind",
           "title": "Cheiro de gás",
-          "t": "Feche o registro geral, abra as janelas e chame um técnico para localizar a origem."
+          "t": "Abra as janelas, feche o registro se for seguro e saia do ambiente. Depois, o técnico localiza a origem com detector."
         },
         {
           "icon": "file-check",
@@ -3414,10 +3685,10 @@
         "nomeCom": "em Copacabana",
         "nomeDe": "de Copacabana",
         "rotulo": "Copacabana e Zona Sul",
-        "h1": "Conserto de aquecedor a gás e gasista em Copacabana e Zona Sul",
+        "h1": "Conserto e manutenção de aquecedor a gás em Copacabana",
         "resumo": "Conserto, manutenção e instalação de aquecedor a gás e serviço de gasista em Copacabana, Leme, Botafogo, Flamengo, Laranjeiras, Ipanema e Leblon, com visita em até 24 horas.",
         "baseTexto": "Rua Candido Benício 1381, sala 205, Praça Seca. Atendemos Copacabana e a Zona Sul em domicílio.",
-        "h2": "Aquecedor a gás e rede de gás em Copacabana pelo mesmo técnico",
+        "h2": "Conserto, manutenção e instalação de aquecedor a gás em Copacabana e na Zona Sul",
         "p1": "Em Copacabana e na Zona Sul, fazemos <a href=\"/conserto-de-aquecedor-a-gas/\">conserto de aquecedor a gás</a> com diagnóstico antes da troca de peça, <a href=\"/manutencao-de-aquecedor-a-gas/\">manutenção de aquecedor a gás</a> anual e instalação ou troca de aparelho, com a exaustão conferida. Somos <a href=\"/assistencia-tecnica-rinnai/\">assistência técnica autorizada Rinnai</a> e integrados às redes Lorenzetti, Komeco e Rheem.",
         "p2": "O mesmo técnico faz o serviço de gasista em apartamentos e condomínios: teste de estanqueidade com laudo pedido pelo condomínio ou pela concessionária, localização de vazamento quando há cheiro de gás, troca de registro, remanejamento de ponto em reforma de cozinha e ligação de fogão e cooktop no gás encanado. O serviço segue a NBR 15526 e os padrões da Naturgy, e termina com teste.",
         "p3": "Atendemos apartamentos, casas e condomínios em Copacabana, Leme, Botafogo, Flamengo, Laranjeiras, Ipanema e Leblon, com nota fiscal e laudo do serviço para a administradora quando necessário. A visita técnica é agendada em até 24 horas.",
@@ -3468,7 +3739,7 @@
             "description": "Revisão anual com limpeza do queimador e checagem da exaustão."
           }
         ],
-        "tituloFaq": "Dúvidas sobre atendimento em Copacabana",
+        "tituloFaq": "Dúvidas sobre aquecedor a gás em Copacabana",
         "faq": [
           {
             "q": "Vocês atendem em Copacabana e na Zona Sul?",
@@ -3485,9 +3756,29 @@
           {
             "q": "Quais marcas de aquecedor vocês atendem em Copacabana?",
             "a": "Todas as marcas de aquecedor a gás: somos autorizada Rinnai e integrados às redes Lorenzetti, Komeco e Rheem, e atendemos também Bosch e Orbis. O serviço tem 90 dias de garantia."
+          },
+          {
+            "q": "Meu aquecedor apaga no meio do banho. Vocês consertam em Copacabana?",
+            "a": "Sim. O desarme no meio do banho pode vir de exaustão obstruída, ventilação insuficiente no ambiente ou sensor sujo. O técnico faz o diagnóstico no local antes de indicar o reparo."
+          },
+          {
+            "q": "Quanto custa a manutenção do aquecedor em Copacabana?",
+            "a": "A manutenção preventiva custa R$ 220 no aquecedor mecânico, de pilha, e R$ 290 no eletrônico, de tomada. O valor cobre a mão de obra da revisão completa. Se for preciso trocar alguma peça, o orçamento é apresentado antes."
+          },
+          {
+            "q": "Vocês instalam e trocam aquecedor em apartamento?",
+            "a": "Sim. Dimensionamos o aparelho pelo número de pontos de água usados ao mesmo tempo, fazemos a ligação de gás e de água, instalamos a chaminé, testamos vazamento e regulamos a chama."
+          },
+          {
+            "q": "O conserto do aquecedor tem garantia?",
+            "a": "Sim. O serviço tem 90 dias de garantia."
+          },
+          {
+            "q": "Vocês também fazem serviço de gasista em Copacabana?",
+            "a": "Sim. O mesmo técnico faz teste de estanqueidade com laudo, localização de vazamento, troca de registro, mudança de ponto de gás e ligação de fogão e cooktop."
           }
         ],
-        "ctaTitulo": "Precisa de gasista ou aquecedor em Copacabana? Fale conosco.",
+        "ctaTitulo": "Aquecedor com defeito em Copacabana? Fale conosco.",
         "atualizado": "2026-12-02",
         "gasista": {
           "h2": "Gasista em Copacabana",
@@ -3517,7 +3808,37 @@
               "retrato": true
             }
           ]
-        }
+        },
+        "secoes": [
+          {
+            "h2": "Quais defeitos de aquecedor a gás atendemos em Copacabana?",
+            "lista": [
+              "Aquecedor que <a href=\"/blog/aquecedor-a-gas-nao-liga/\">não liga</a> ou não acende.",
+              "Aquecedor que <a href=\"/blog/aquecedor-apaga-durante-o-banho/\">apaga durante o banho</a>.",
+              "Aparelho que liga, mas <a href=\"/aquecedor-nao-esquenta-a-agua/\">não esquenta a água</a>.",
+              "Código de erro no painel, como o <a href=\"/blog/erro-11-rinnai/\">erro 11 da Rinnai</a>.",
+              "<a href=\"/blog/aquecedor-vazando-agua/\">Vazamento de água</a> no aparelho."
+            ],
+            "depois": [
+              "O técnico faz o diagnóstico antes de trocar qualquer peça e apresenta o orçamento antes do conserto. A visita técnica custa R$ 160 e não é cobrada se o serviço for aprovado e executado na mesma visita."
+            ]
+          },
+          {
+            "h2": "De quanto em quanto tempo fazer a manutenção do aquecedor a gás?",
+            "ps": [
+              "Uma vez por ano em uso residencial normal e a cada seis meses em prédios e locais de uso intenso. Na revisão, limpamos queimadores e trocador de calor, medimos a pressão de gás e de água, testamos o sensor de fluxo e verificamos a exaustão e a ventilação.",
+              "A manutenção preventiva custa R$ 220 no aquecedor mecânico, de pilha, e R$ 290 no eletrônico, de tomada. Se a revisão mostrar que é preciso trocar alguma peça, o orçamento é apresentado antes.",
+              "Demora para aquecer, chama amarela em vez de azul e ruído diferente ao acender são sinais de que a revisão está atrasada."
+            ]
+          },
+          {
+            "h2": "Instalação e troca de aquecedor em apartamento: o que conferimos?",
+            "ps": [
+              "Antes de instalar, avaliamos quantos pontos de água serão usados ao mesmo tempo e o tipo de gás disponível, para indicar o aparelho do tamanho certo. Na <a href=\"/instalacao-de-aquecedor-a-gas/\">instalação de aquecedor a gás</a>, fazemos a ligação de gás e de água, instalamos a chaminé no diâmetro pedido pelo fabricante, testamos vazamento e regulamos a chama.",
+              "O local precisa de exaustão adequada e ventilação permanente. Avaliamos o ambiente na visita e indicamos a posição adequada para o aparelho. As medidas por modelo estão no guia <a href=\"/blog/chamine-para-aquecedor/\">chaminé para aquecedor a gás</a>."
+            ]
+          }
+        ]
       },
       "meier": {
         "seoTitulo": "Aquecedor a gás e gasista no Méier | TecDaniel's",

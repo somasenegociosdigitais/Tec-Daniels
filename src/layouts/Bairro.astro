@@ -12,6 +12,7 @@ import { NEGOCIO } from '../data/site.js';
 import conteudo from '../data/conteudo.json';
 import FormContato from '../components/FormContato.astro';
 import FotosObra from '../components/FotosObra.astro';
+import SecoesExtras from '../components/SecoesExtras.astro';
 
 const { slug } = Astro.props;
 const { BAIRROS, AVALIACOES, VIZINHOS, MAPA_SERVICOS } = conteudo.bairro;
@@ -43,7 +44,8 @@ const vizinhos = (VIZINHOS[slug] || []).map((v) => {
   return { label: chave, href: alvo ? '/aquecedor-a-gas-' + alvo + '/' : '/area-de-atendimento/' };
 });
 // Fase 2 (21/10/2026): links no corpo para as páginas de dinheiro, sem repetir destino já linkado no texto.
-const texto = [b.p1, b.p2, b.p3, b.gasista ? b.gasista.p : ''].join(' ');
+const textoSecoes = (b.secoes || []).flatMap((x) => [...(x.ps || []), ...(x.lista || []), ...(x.depois || [])]);
+const texto = [b.p1, b.p2, b.p3, b.gasista ? b.gasista.p : '', ...textoSecoes].join(' ');
 const tem = (h) => texto.includes('href="' + h + '"');
 const v = (arr) => arr[[...slug].reduce((s, ch) => s + ch.charCodeAt(0), 0) % arr.length];
 const extras = [
@@ -123,6 +125,8 @@ const extras = [
 </div>
 </div>
 </section>
+
+<SecoesExtras itens={b.secoes} />
 
 {b.gasista && (
 <section class="secao secao--curta" style="border-top:var(--bw-hair) solid var(--border-hairline)">

@@ -14,6 +14,7 @@ import conteudo from '../data/conteudo.json';
 import FotosObra from '../components/FotosObra.astro';
 import { FOTOS_POR_PAGINA } from '../data/fotos.js';
 import FormContato from '../components/FormContato.astro';
+import SecoesExtras from '../components/SecoesExtras.astro';
 
 const { slug } = Astro.props;
 const { PAGINAS, SINAIS, RELACIONADOS, AVALIACOES, MODELOS, ICONES, SITUACOES } = conteudo.servico;
@@ -57,7 +58,8 @@ const FORM_SERVICO = {
 };
 // Fase 2 (21/10/2026): links no corpo para as páginas de dinheiro.
 // No máximo 1 link por destino no corpo: se o texto (p1-p3) já linka, a nota não repete.
-const texto = [p.p1, p.p2, p.p3].join(' ');
+const textoSecoes = (p.secoes || []).flatMap((x) => [...(x.ps || []), ...(x.lista || []), ...(x.depois || [])]);
+const texto = [p.p1, p.p2, p.p3, ...textoSecoes].join(' ');
 const tem = (h) => texto.includes('href="' + h + '"');
 const v = (arr) => arr[[...slug].reduce((s, ch) => s + ch.charCodeAt(0), 0) % arr.length];
 const GAS = ['gasista', 'teste-de-estanqueidade', 'teste-de-vazamento-de-gas', 'substituicao-de-tubulacao-de-gas', 'remanejamento-de-ponto-de-gas', 'aplicacao-de-resina-em-tubulacao', 'conversao-de-fogao', 'instalacao-de-fogao-e-cooktop'];
@@ -160,6 +162,8 @@ const FORM_MARCA = { 'pressurizador-lorenzetti': 'Lorenzetti', 'pressurizador-ko
 </div>
 </div>
 </section>
+
+<SecoesExtras itens={p.secoes} />
 
 {p.temPrecos && (
 <section class="secao secao--alt">
