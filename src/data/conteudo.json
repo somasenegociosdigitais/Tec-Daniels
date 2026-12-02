@@ -298,7 +298,7 @@
         "resumo": "Técnico gasista para instalação, remanejamento e reparo de rede de gás em casas, apartamentos e condomínios, com teste de estanqueidade e laudo.",
         "h2": "Serviço de gás feito por técnico, com teste no final",
         "p1": "Gasista no Rio de Janeiro e Grande Rio para instalação, alteração e reparo de redes de gás. Muita gente chama esse profissional de bombeiro gasista: é o mesmo técnico, que cuida da rede de gás da casa ou do condomínio. O serviço envolve tubulação adequada, pressão correta, ventilação e <a href=\"/teste-de-estanqueidade/\">teste de estanqueidade</a> para verificar a vedação da rede. A execução segue o padrão Naturgy.",
-        "p2": "Instalamos e substituímos tubulação de cobre e ferro galvanizado, remanejamos pontos de fogão e aquecedor, trocamos registros, fazemos <a href=\"/conversao-de-fogao/\">conversão de fogão</a> e forno e corrigimos vazamentos. Quando possível, o reparo é feito sem quebrar a parede.",
+        "p2": "Fazemos a <a href=\"/instalacao-de-gas-encanado/\">instalação de gás encanado</a>, instalamos e substituímos tubulação de cobre e ferro galvanizado, remanejamos pontos de fogão e aquecedor, trocamos registros, fazemos <a href=\"/conversao-de-fogao/\">conversão de fogão</a> e forno e corrigimos vazamentos. Quando possível, o reparo é feito sem quebrar a parede.",
         "p3": "Depois do serviço, realizamos o teste de estanqueidade e emitimos o laudo do que foi executado. Atendemos residências, condomínios e pontos comerciais no Rio, Grande Rio e Baixada Fluminense.",
         "checklist": [
           "Instalação de tubulação de gás",
@@ -339,8 +339,8 @@
             "a": "Sim. Atendemos condomínios, inclusive serviços de prumada e cronograma por unidade, com relatório para a administradora."
           }
         ],
-        "atualizado": "2026-11-12",
-        "p4": "Gasista por região: atendemos em domicílio em <a href=\"/aquecedor-a-gas-copacabana/\">Copacabana e Zona Sul</a>, na <a href=\"/aquecedor-a-gas-barra-da-tijuca/\">Barra da Tijuca</a>, na <a href=\"/aquecedor-a-gas-tijuca/\">Tijuca</a>, no <a href=\"/aquecedor-a-gas-meier/\">Méier e Zona Norte</a>, em <a href=\"/aquecedor-a-gas-jacarepagua/\">Jacarepaguá</a>, em <a href=\"/aquecedor-a-gas-niteroi/\">Niterói</a> e na <a href=\"/aquecedor-a-gas-baixada-fluminense/\">Baixada Fluminense</a>."
+        "atualizado": "2026-12-02",
+        "p4": "Gasista por região: atendemos em domicílio em <a href=\"/gasista-copacabana/\">Copacabana</a>, em <a href=\"/gasista-botafogo/\">Botafogo</a>, na <a href=\"/gasista-barra-da-tijuca/\">Barra da Tijuca</a>, no <a href=\"/gasista-recreio/\">Recreio</a>, na <a href=\"/gasista-tijuca/\">Tijuca</a>, no <a href=\"/aquecedor-a-gas-meier/\">Méier e Zona Norte</a>, em <a href=\"/aquecedor-a-gas-jacarepagua/\">Jacarepaguá</a>, em <a href=\"/aquecedor-a-gas-niteroi/\">Niterói</a> e na <a href=\"/aquecedor-a-gas-baixada-fluminense/\">Baixada Fluminense</a>."
       },
       "remanejamento-de-ponto-de-gas": {
         "seoTitulo": "Remanejamento de ponto de gás no Rio | TecDaniel's",
@@ -1092,6 +1092,369 @@
           }
         ],
         "atualizado": "2026-11-16"
+      },
+      "gasista-tijuca": {
+        "seoTitulo": "Gasista na Tijuca: rede de gás e fogão | TecDaniel's",
+        "seoDescricao": "Gasista na Tijuca para vazamento, teste de estanqueidade com laudo, troca de registro, mudança de ponto e ligação de fogão. Visita em até 24h. WhatsApp.",
+        "rotulo": "Gasista na Tijuca",
+        "curto": "Rede de gás, fogão e laudo na Tijuca e arredores.",
+        "h1": "Gasista na Tijuca",
+        "resumo": "Técnico gasista na Tijuca para vazamento, teste de estanqueidade com laudo, troca de registro, mudança de ponto de gás e ligação de fogão e cooktop, em apartamento, casa e condomínio.",
+        "h2": "Gasista na Tijuca para prédio antigo, reforma de cozinha e laudo do condomínio",
+        "p1": "O serviço de gasista na Tijuca cobre a rede de gás do apartamento, da casa ou do condomínio: <a href=\"/teste-de-vazamento-de-gas/\">localização de vazamento</a> com detector, <a href=\"/teste-de-estanqueidade/\">teste de estanqueidade</a> com laudo, troca de registro, <a href=\"/remanejamento-de-ponto-de-gas/\">remanejamento de ponto de gás</a> e ligação de fogão e cooktop. Muita gente chama esse profissional de bombeiro gasista: é o mesmo técnico.",
+        "p2": "Em prédio antigo, a rede de gás pode ser de ferro galvanizado, que pode sofrer corrosão interna e apresentar vazamento. Quando o teste aponta perda de pressão, mostramos o trecho com problema e o orçamento do reparo antes de começar. Conforme o caso, o reparo é a <a href=\"/substituicao-de-tubulacao-de-gas/\">substituição do trecho por cobre</a> ou a <a href=\"/aplicacao-de-resina-em-tubulacao/\">aplicação de resina</a>, que pode evitar a quebra da parede.",
+        "p3": "Atendemos a Tijuca e os bairros próximos, como Alto da Boa Vista, Usina, Muda, Andaraí, Grajaú e Vila Isabel. O serviço segue a NBR 15526 e os padrões da Naturgy e termina com teste. A visita técnica é agendada em até 24 horas, e o serviço tem 90 dias de garantia. Para o aquecedor, veja <a href=\"/aquecedor-a-gas-tijuca/\">conserto de aquecedor a gás na Tijuca</a>.",
+        "checklist": [
+          "Localização de vazamento com detector",
+          "Teste de estanqueidade com laudo",
+          "Troca de registro de gás",
+          "Remanejamento de ponto de gás",
+          "Ligação de fogão e cooktop",
+          "Conversão de fogão e forno",
+          "Substituição de tubulação por cobre",
+          "Aplicação de resina em tubulação",
+          "Atendimento a condomínio",
+          "Garantia de 90 dias no serviço"
+        ],
+        "tituloSinais": "Quando chamar um gasista na Tijuca",
+        "tituloFaq": "Dúvidas sobre gasista na Tijuca",
+        "ctaTitulo": "Precisa de um gasista na Tijuca? Fale conosco.",
+        "faq": [
+          {
+            "q": "Vocês têm gasista na Tijuca?",
+            "a": "Sim. Atendemos a Tijuca e os bairros próximos, como Andaraí, Grajaú, Vila Isabel, Usina, Muda e Alto da Boa Vista, em apartamento, casa e condomínio."
+          },
+          {
+            "q": "Em quanto tempo o gasista chega na Tijuca?",
+            "a": "A visita técnica é feita em até 24 horas, e o horário é combinado pelo WhatsApp."
+          },
+          {
+            "q": "Quanto custa o gasista na Tijuca?",
+            "a": "A visita técnica com diagnóstico custa R$ 160 e não é cobrada se você aprovar o orçamento e o serviço for executado na mesma visita. O valor do serviço depende do que precisa ser feito e é fechado antes da execução."
+          },
+          {
+            "q": "Senti cheiro de gás no apartamento. O que faço?",
+            "a": "Feche o registro geral, abra portas e janelas, não acione interruptores e não use chama. Depois chame um técnico para localizar a origem com detector de gás e teste de pressão."
+          },
+          {
+            "q": "O laudo de estanqueidade serve para o condomínio?",
+            "a": "Sim. Fazemos o teste com manômetro, registramos a pressão inicial e a final e emitimos o laudo assinado, que pode ser pedido pela administradora do condomínio ou pela concessionária."
+          }
+        ],
+        "atualizado": "2026-12-02",
+        "pai": {
+          "nome": "Gasista",
+          "href": "/gasista/"
+        },
+        "areaServida": [
+          "Tijuca",
+          "Alto da Boa Vista",
+          "Usina",
+          "Muda",
+          "Andaraí",
+          "Grajaú",
+          "Vila Isabel"
+        ]
+      },
+      "gasista-copacabana": {
+        "seoTitulo": "Gasista em Copacabana: rede de gás e laudo | TecDaniel's",
+        "seoDescricao": "Gasista em Copacabana e Zona Sul: teste de estanqueidade com laudo, vazamento, troca de registro, mudança de ponto e ligação de fogão. Visita em até 24h.",
+        "rotulo": "Gasista em Copacabana",
+        "curto": "Rede de gás, fogão e laudo em Copacabana e Zona Sul.",
+        "h1": "Gasista em Copacabana",
+        "resumo": "Técnico gasista em Copacabana e na Zona Sul para teste de estanqueidade com laudo, vazamento, troca de registro, mudança de ponto de gás e ligação de fogão e cooktop no gás encanado.",
+        "h2": "Gasista em Copacabana para apartamento e condomínio, com laudo para a administradora",
+        "p1": "Em Copacabana, atendemos apartamentos e condomínios com serviço de gasista: teste de estanqueidade com laudo pedido pelo condomínio ou pela concessionária, <a href=\"/teste-de-vazamento-de-gas/\">localização de vazamento</a> quando há cheiro de gás, troca de registro, <a href=\"/remanejamento-de-ponto-de-gas/\">remanejamento de ponto</a> em reforma de cozinha e ligação de fogão e cooktop no gás encanado.",
+        "p2": "No <a href=\"/teste-de-estanqueidade/\">teste de estanqueidade</a>, usamos manômetro calibrado, registramos a pressão inicial e a final e entregamos o laudo assinado. Se a rede for reprovada, localizamos o vazamento e apresentamos o orçamento do reparo na mesma visita. Para a administradora, emitimos nota fiscal e laudo do serviço.",
+        "p3": "O serviço segue a NBR 15526 e os padrões da Naturgy. A equipe sai da nossa base na Praça Seca, em Jacarepaguá, e a visita técnica é agendada em até 24 horas. Atendemos também Leme, Flamengo, Laranjeiras, Ipanema e Leblon, e temos uma página de <a href=\"/gasista-botafogo/\">gasista em Botafogo</a>. Para o aquecedor, veja <a href=\"/aquecedor-a-gas-copacabana/\">conserto de aquecedor a gás em Copacabana</a>.",
+        "checklist": [
+          "Teste de estanqueidade com laudo",
+          "Localização de vazamento com detector",
+          "Troca de registro de gás",
+          "Remanejamento de ponto de gás",
+          "Ligação de fogão e cooktop",
+          "Conversão de fogão e forno",
+          "Nota fiscal e laudo para a administradora",
+          "Atendimento a condomínio",
+          "Visita técnica em até 24 horas",
+          "Garantia de 90 dias no serviço"
+        ],
+        "tituloSinais": "Quando chamar um gasista em Copacabana",
+        "tituloFaq": "Dúvidas sobre gasista em Copacabana",
+        "ctaTitulo": "Precisa de um gasista em Copacabana? Fale conosco.",
+        "faq": [
+          {
+            "q": "Vocês têm gasista em Copacabana e na Zona Sul?",
+            "a": "Sim. Atendemos em domicílio em Copacabana, Leme, Botafogo, Flamengo, Laranjeiras, Ipanema e Leblon, em apartamento, casa e condomínio."
+          },
+          {
+            "q": "Em quanto tempo o gasista chega em Copacabana?",
+            "a": "Fazemos a visita técnica em até 24 horas. A equipe sai da nossa base na Praça Seca, em Jacarepaguá, e o horário é combinado pelo WhatsApp."
+          },
+          {
+            "q": "Quanto custa o gasista em Copacabana?",
+            "a": "A visita técnica com diagnóstico custa R$ 160 e não é cobrada se você aprovar o orçamento e o serviço for executado na mesma visita. O valor do serviço depende do que precisa ser feito e é fechado antes da execução."
+          },
+          {
+            "q": "Vocês ligam fogão e cooktop no gás encanado?",
+            "a": "Sim. Instalamos fogão de piso, cooktop e forno embutido no gás encanado, com mangueira e registro adequados e teste de vazamento no final. Se o aparelho veio regulado para botijão, fazemos a conversão."
+          },
+          {
+            "q": "Vocês emitem nota fiscal e laudo para o condomínio?",
+            "a": "Sim. Emitimos nota fiscal e, nos serviços de rede de gás, o laudo do que foi executado, para o morador entregar à administradora."
+          }
+        ],
+        "atualizado": "2026-12-02",
+        "pai": {
+          "nome": "Gasista",
+          "href": "/gasista/"
+        },
+        "areaServida": [
+          "Copacabana",
+          "Leme",
+          "Botafogo",
+          "Flamengo",
+          "Laranjeiras",
+          "Ipanema",
+          "Leblon"
+        ]
+      },
+      "gasista-barra-da-tijuca": {
+        "seoTitulo": "Gasista na Barra da Tijuca: gás e cooktop | TecDaniel's",
+        "seoDescricao": "Gasista na Barra da Tijuca para mudança de ponto de gás, ligação de cooktop, vazamento e teste de estanqueidade com laudo. Visita em até 24h. WhatsApp.",
+        "rotulo": "Gasista na Barra da Tijuca",
+        "curto": "Ponto de gás, cooktop e laudo na Barra da Tijuca.",
+        "h1": "Gasista na Barra da Tijuca",
+        "resumo": "Técnico gasista na Barra da Tijuca para mudança de ponto de gás em reforma, ligação de fogão e cooktop, localização de vazamento e teste de estanqueidade com laudo para o condomínio.",
+        "h2": "Gasista na Barra da Tijuca para reforma, cooktop e laudo do condomínio",
+        "p1": "Em apartamento reformado, o gasista na Barra da Tijuca entra para mudar o ponto de gás da cozinha, ligar o cooktop na bancada nova e fazer o <a href=\"/teste-de-estanqueidade/\">teste de estanqueidade</a> quando o condomínio exige laudo. Também localizamos vazamento com detector e trocamos registro com defeito. O serviço segue a NBR 15526 e os padrões da Naturgy.",
+        "p2": "No <a href=\"/remanejamento-de-ponto-de-gas/\">remanejamento de ponto de gás</a>, refazemos o trecho de tubulação até a nova posição, em cobre embutido ou aparente, com o menor trecho e a menor quebra possível. O ponto antigo é lacrado com segurança. Também criamos pontos para churrasqueira e forno embutido, conforme as condições da instalação.",
+        "p3": "Atendemos condomínios como Península, Barra Bonita e Jardim Oceânico, além de casas no Itanhangá, com nota fiscal e laudo do serviço para a administradora. A visita técnica é agendada em até 24 horas, e o serviço tem 90 dias de garantia. Veja também <a href=\"/gasista-recreio/\">gasista no Recreio</a> e, para o aquecedor, <a href=\"/aquecedor-a-gas-barra-da-tijuca/\">conserto de aquecedor a gás na Barra da Tijuca</a>.",
+        "checklist": [
+          "Remanejamento de ponto de gás",
+          "Ligação de fogão e cooktop",
+          "Ponto para churrasqueira e forno embutido",
+          "Teste de estanqueidade com laudo",
+          "Localização de vazamento com detector",
+          "Troca de registro de gás",
+          "Conversão de fogão e forno",
+          "Nota fiscal e laudo para a administradora",
+          "Atendimento a condomínio",
+          "Garantia de 90 dias no serviço"
+        ],
+        "tituloSinais": "Quando chamar um gasista na Barra da Tijuca",
+        "tituloFaq": "Dúvidas sobre gasista na Barra da Tijuca",
+        "ctaTitulo": "Precisa de um gasista na Barra da Tijuca? Fale conosco.",
+        "faq": [
+          {
+            "q": "Vocês têm gasista na Barra da Tijuca?",
+            "a": "Sim. Atendemos a Barra da Tijuca inteira, incluindo Jardim Oceânico, Península, Barra Bonita e Itanhangá, em apartamento, casa, cobertura e condomínio."
+          },
+          {
+            "q": "Dá para mudar o ponto de gás na reforma da cozinha?",
+            "a": "Dá. Refazemos a tubulação até a nova posição do fogão ou do cooktop, lacramos o ponto antigo e terminamos com teste de estanqueidade e laudo do trecho executado."
+          },
+          {
+            "q": "Vocês fazem ponto de gás para churrasqueira?",
+            "a": "Sim. Criamos pontos para churrasqueira e forno embutido, conforme as condições da instalação. Avaliamos o trajeto na visita e apresentamos o orçamento fechado."
+          },
+          {
+            "q": "Em quanto tempo o gasista chega na Barra?",
+            "a": "A visita técnica é feita em até 24 horas, e o horário é combinado pelo WhatsApp."
+          },
+          {
+            "q": "Quanto custa o gasista na Barra da Tijuca?",
+            "a": "A visita técnica com diagnóstico custa R$ 160 e não é cobrada se você aprovar o orçamento e o serviço for executado na mesma visita. O valor do serviço depende do que precisa ser feito e é fechado antes da execução."
+          }
+        ],
+        "atualizado": "2026-12-02",
+        "pai": {
+          "nome": "Gasista",
+          "href": "/gasista/"
+        },
+        "areaServida": [
+          "Barra da Tijuca",
+          "Jardim Oceânico",
+          "Península",
+          "Barra Bonita",
+          "Itanhangá"
+        ]
+      },
+      "gasista-recreio": {
+        "seoTitulo": "Gasista no Recreio dos Bandeirantes | TecDaniel's",
+        "seoDescricao": "Gasista no Recreio dos Bandeirantes para vazamento, troca de registro e de tubulação, ligação de fogão e teste de estanqueidade com laudo. Visita em até 24h.",
+        "rotulo": "Gasista no Recreio",
+        "curto": "Rede de gás, registro e fogão no Recreio e nas Vargens.",
+        "h1": "Gasista no Recreio dos Bandeirantes",
+        "resumo": "Técnico gasista no Recreio dos Bandeirantes para vazamento, troca de registro e de trecho de tubulação, mudança de ponto de gás, ligação de fogão e cooktop e teste de estanqueidade com laudo.",
+        "h2": "Gasista no Recreio: a maresia também ataca a rede de gás",
+        "p1": "No Recreio, a maresia que corrói o aquecedor também ataca registros e trechos aparentes da rede de gás. Como gasista no Recreio, fazemos <a href=\"/teste-de-vazamento-de-gas/\">teste de vazamento</a> com detector, <a href=\"/teste-de-estanqueidade/\">teste de estanqueidade</a> com laudo, troca de registro e de trecho de tubulação, remanejamento de ponto e ligação de fogão e cooktop.",
+        "p2": "Quando o registro ou um trecho da rede está comprometido, trocamos a peça e testamos a ligação antes de liberar o uso. Na <a href=\"/substituicao-de-tubulacao-de-gas/\">substituição de tubulação</a>, planejamos o trajeto para reduzir a quebra e, quando a instalação permite, usamos tubulação aparente em cobre.",
+        "p3": "Atendemos o Recreio inteiro, da Gleba ao Pontal, além de Vargem Pequena e Vargem Grande, em casa, apartamento e condomínio. A visita técnica é agendada em até 24 horas, e o serviço tem 90 dias de garantia. Veja também <a href=\"/gasista-barra-da-tijuca/\">gasista na Barra da Tijuca</a> e, para o aquecedor, <a href=\"/aquecedor-a-gas-recreio-dos-bandeirantes/\">conserto de aquecedor a gás no Recreio</a>.",
+        "checklist": [
+          "Teste de vazamento com detector",
+          "Teste de estanqueidade com laudo",
+          "Troca de registro de gás",
+          "Troca de trecho de tubulação",
+          "Remanejamento de ponto de gás",
+          "Ligação de fogão e cooktop",
+          "Conversão de fogão e forno",
+          "Atendimento a condomínio",
+          "Visita técnica em até 24 horas",
+          "Garantia de 90 dias no serviço"
+        ],
+        "tituloSinais": "Quando chamar um gasista no Recreio",
+        "tituloFaq": "Dúvidas sobre gasista no Recreio",
+        "ctaTitulo": "Precisa de um gasista no Recreio? Fale conosco.",
+        "faq": [
+          {
+            "q": "Vocês têm gasista no Recreio?",
+            "a": "Sim. Atendemos o Recreio dos Bandeirantes inteiro, da Gleba ao Pontal, além de Vargem Pequena e Vargem Grande."
+          },
+          {
+            "q": "A maresia estraga a rede de gás?",
+            "a": "A maresia ataca registros e trechos aparentes da rede de gás. Na visita, verificamos esses pontos com detector e, se for preciso, trocamos o registro ou o trecho de tubulação."
+          },
+          {
+            "q": "Vocês ligam fogão no gás encanado e no botijão?",
+            "a": "Sim. Instalamos fogão de piso, cooktop e forno embutido no gás encanado ou no botijão, com ligação adequada e teste de vazamento no final."
+          },
+          {
+            "q": "Em quanto tempo o gasista chega ao Recreio?",
+            "a": "A visita técnica é feita em até 24 horas, e o horário é combinado pelo WhatsApp."
+          },
+          {
+            "q": "Quanto custa o gasista no Recreio?",
+            "a": "A visita técnica com diagnóstico custa R$ 160 e não é cobrada se você aprovar o orçamento e o serviço for executado na mesma visita. O valor do serviço depende do que precisa ser feito e é fechado antes da execução."
+          }
+        ],
+        "atualizado": "2026-12-02",
+        "pai": {
+          "nome": "Gasista",
+          "href": "/gasista/"
+        },
+        "areaServida": [
+          "Recreio dos Bandeirantes",
+          "Gleba A",
+          "Gleba B",
+          "Pontal",
+          "Vargem Pequena",
+          "Vargem Grande"
+        ]
+      },
+      "gasista-botafogo": {
+        "seoTitulo": "Gasista em Botafogo: rede de gás e fogão | TecDaniel's",
+        "seoDescricao": "Gasista em Botafogo para ligação de fogão e cooktop no gás encanado, conversão, vazamento e teste de estanqueidade com laudo. Visita em até 24h. WhatsApp.",
+        "rotulo": "Gasista em Botafogo",
+        "curto": "Fogão, conversão e rede de gás em Botafogo.",
+        "h1": "Gasista em Botafogo",
+        "resumo": "Técnico gasista em Botafogo para ligação de fogão e cooktop no gás encanado, conversão de fogão, localização de vazamento, troca de registro e teste de estanqueidade com laudo.",
+        "h2": "Gasista em Botafogo para ligação de fogão, vazamento e laudo",
+        "p1": "Em Botafogo, atendemos apartamentos e condomínios com serviço de gasista: <a href=\"/instalacao-de-fogao-e-cooktop/\">ligação de fogão e cooktop</a> no gás encanado, <a href=\"/teste-de-vazamento-de-gas/\">localização de vazamento</a> quando há cheiro de gás, troca de registro, mudança de ponto de gás e <a href=\"/teste-de-estanqueidade/\">teste de estanqueidade</a> com laudo.",
+        "p2": "A ligação em gás encanado pede mangueira e registro adequados, montagem correta, regulagem e teste de vazamento, e por isso muitas lojas não fazem essa instalação. Instalamos fogão de piso, cooktop e forno embutido de marcas como Electrolux, Brastemp e Consul. Se o aparelho veio regulado para botijão, fazemos a <a href=\"/conversao-de-fogao/\">conversão de fogão</a>, trocando os injetores e regulando a chama.",
+        "p3": "Atendemos Botafogo e os bairros vizinhos da Zona Sul, como Flamengo e Laranjeiras. O serviço segue a NBR 15526 e os padrões da Naturgy, e a visita técnica é agendada em até 24 horas. Veja também <a href=\"/gasista-copacabana/\">gasista em Copacabana</a> e, para o aquecedor, <a href=\"/aquecedor-a-gas-copacabana/\">conserto de aquecedor a gás na Zona Sul</a>.",
+        "checklist": [
+          "Ligação de fogão e cooktop",
+          "Conversão de fogão e forno",
+          "Localização de vazamento com detector",
+          "Teste de estanqueidade com laudo",
+          "Troca de registro de gás",
+          "Remanejamento de ponto de gás",
+          "Nota fiscal e laudo para a administradora",
+          "Atendimento a condomínio",
+          "Visita técnica em até 24 horas",
+          "Garantia de 90 dias no serviço"
+        ],
+        "tituloSinais": "Quando chamar um gasista em Botafogo",
+        "tituloFaq": "Dúvidas sobre gasista em Botafogo",
+        "ctaTitulo": "Precisa de um gasista em Botafogo? Fale conosco.",
+        "faq": [
+          {
+            "q": "Vocês têm gasista em Botafogo?",
+            "a": "Sim. Atendemos Botafogo e os bairros vizinhos da Zona Sul, como Flamengo e Laranjeiras, em apartamento, casa e condomínio."
+          },
+          {
+            "q": "A loja não instala o fogão no gás encanado. Vocês instalam?",
+            "a": "Sim. A ligação em gás encanado exige materiais adequados, montagem correta, regulagem e teste de vazamento. Esse é o serviço do gasista."
+          },
+          {
+            "q": "Meu fogão é de botijão e o apartamento tem gás encanado. Preciso trocar o fogão?",
+            "a": "Não. A conversão adapta o próprio aparelho ao gás de rua, com a troca dos injetores e a regulagem da chama. Custa R$ 220 de mão de obra."
+          },
+          {
+            "q": "Em quanto tempo o gasista chega em Botafogo?",
+            "a": "A visita técnica é feita em até 24 horas. A equipe sai da nossa base na Praça Seca, em Jacarepaguá, e o horário é combinado pelo WhatsApp."
+          },
+          {
+            "q": "Quanto custa o gasista em Botafogo?",
+            "a": "A visita técnica com diagnóstico custa R$ 160 e não é cobrada se você aprovar o orçamento e o serviço for executado na mesma visita. O valor do serviço depende do que precisa ser feito e é fechado antes da execução."
+          }
+        ],
+        "atualizado": "2026-12-02",
+        "pai": {
+          "nome": "Gasista",
+          "href": "/gasista/"
+        },
+        "areaServida": [
+          "Botafogo",
+          "Flamengo",
+          "Laranjeiras"
+        ]
+      },
+      "instalacao-de-gas-encanado": {
+        "seoTitulo": "Instalação de gás encanado no Rio de Janeiro | TecDaniel's",
+        "seoDescricao": "Instalação de gás encanado em apartamento e casa no Rio: tubulação interna, ligação de fogão e aquecedor, conversão e teste de estanqueidade com laudo.",
+        "rotulo": "Instalação de gás encanado",
+        "curto": "Rede interna, ligação dos aparelhos e laudo.",
+        "h1": "Instalação de gás encanado no Rio de Janeiro",
+        "resumo": "Instalação da rede interna de gás encanado em apartamento, casa e condomínio: tubulação do medidor até os pontos, ligação de fogão e aquecedor, conversão dos aparelhos e teste de estanqueidade com laudo.",
+        "h2": "Do medidor até o fogão e o aquecedor: a parte da instalação que cabe ao gasista",
+        "p1": "A instalação de gás encanado tem duas partes. O fornecimento do gás e o medidor são da concessionária, que no Rio de Janeiro é a Naturgy. A rede interna, do medidor até o fogão e o aquecedor, é feita por um técnico <a href=\"/gasista/\">gasista</a>. É essa parte que a TecDaniel's executa, seguindo a NBR 15526 e os padrões da Naturgy.",
+        "p2": "Instalamos a tubulação de gás em cobre, embutida ou aparente, criamos os pontos de fogão, cooktop, forno e aquecedor e colocamos um registro para cada aparelho. Depois fazemos a <a href=\"/instalacao-de-fogao-e-cooktop/\">ligação do fogão e do cooktop</a>, com mangueira e registro adequados ao gás de rua, e a ligação do aquecedor a gás.",
+        "p3": "Se o fogão veio regulado para botijão, fazemos a <a href=\"/conversao-de-fogao/\">conversão para gás natural</a>, trocando os injetores e regulando a chama. Toda instalação termina com <a href=\"/teste-de-estanqueidade/\">teste de estanqueidade</a> e laudo do serviço executado, que pode ser pedido pela concessionária ou pela administradora do condomínio. Atendemos residências, condomínios e pontos comerciais no Rio, Grande Rio e Baixada Fluminense.",
+        "p4": "Gasista por bairro: <a href=\"/gasista-tijuca/\">Tijuca</a>, <a href=\"/gasista-copacabana/\">Copacabana</a>, <a href=\"/gasista-botafogo/\">Botafogo</a>, <a href=\"/gasista-barra-da-tijuca/\">Barra da Tijuca</a> e <a href=\"/gasista-recreio/\">Recreio</a>.",
+        "checklist": [
+          "Tubulação de gás em cobre",
+          "Pontos de fogão, cooktop e forno",
+          "Ponto de gás para aquecedor",
+          "Registro para cada aparelho",
+          "Ligação de fogão e cooktop",
+          "Conversão de fogão para gás natural",
+          "Remanejamento de ponto de gás",
+          "Teste de estanqueidade com laudo",
+          "Atendimento a condomínio",
+          "Garantia de 90 dias no serviço"
+        ],
+        "tituloSinais": "Quando pedir a instalação de gás encanado",
+        "tituloFaq": "Dúvidas sobre instalação de gás encanado",
+        "ctaTitulo": "Vai instalar gás encanado? Fale conosco.",
+        "faq": [
+          {
+            "q": "Quem faz a instalação de gás encanado: a Naturgy ou o gasista?",
+            "a": "A concessionária cuida do fornecimento do gás e do medidor. A rede interna do imóvel, do medidor até o fogão e o aquecedor, é feita por técnico gasista, com teste de estanqueidade no final."
+          },
+          {
+            "q": "Quanto custa a instalação de gás encanado?",
+            "a": "Depende da metragem da tubulação, do acesso e do número de pontos. Fazemos o levantamento na visita e apresentamos o orçamento fechado antes do serviço. A visita técnica custa R$ 160 e não é cobrada se o serviço for aprovado e executado na mesma visita."
+          },
+          {
+            "q": "Meu fogão é de botijão. Funciona no gás encanado?",
+            "a": "Funciona depois da conversão, que troca os injetores e regula a chama para o gás natural. Não é preciso comprar outro fogão. A conversão custa R$ 220 de mão de obra."
+          },
+          {
+            "q": "Precisa quebrar a parede para instalar gás encanado?",
+            "a": "Nem sempre. Quando a instalação permite, usamos tubulação aparente em cobre. Se for necessário embutir, planejamos o trajeto para reduzir a quebra."
+          },
+          {
+            "q": "A instalação de gás encanado tem laudo?",
+            "a": "Sim. Depois do serviço, fazemos o teste de estanqueidade e emitimos o laudo assinado do que foi executado."
+          },
+          {
+            "q": "Vocês instalam gás encanado em apartamento?",
+            "a": "Sim. Atendemos apartamento, casa, condomínio e ponto comercial no Rio de Janeiro, no Grande Rio e na Baixada Fluminense."
+          }
+        ],
+        "atualizado": "2026-12-02"
       }
     },
     "SINAIS": {
@@ -1490,6 +1853,138 @@
           "title": "Pressurizador liga e desliga",
           "t": "Pode haver desregulagem do pressostato ou vazamento na rede de água."
         }
+      ],
+      "gasista-tijuca": [
+        {
+          "icon": "wind",
+          "title": "Cheiro de gás no apartamento",
+          "t": "Feche o registro geral, abra as janelas e chame um técnico para localizar a origem."
+        },
+        {
+          "icon": "file-check",
+          "title": "O condomínio pediu laudo",
+          "t": "Fazemos o teste de estanqueidade e entregamos o laudo assinado."
+        },
+        {
+          "icon": "move",
+          "title": "Reforma de cozinha",
+          "t": "Fogão ou cooktop em nova posição pode exigir remanejamento do ponto de gás."
+        },
+        {
+          "icon": "cable",
+          "title": "Rede antiga de ferro",
+          "t": "Tubulações antigas podem sofrer corrosão interna e apresentar vazamentos."
+        }
+      ],
+      "gasista-copacabana": [
+        {
+          "icon": "file-check",
+          "title": "A administradora pediu laudo",
+          "t": "Fazemos o teste de estanqueidade e entregamos o laudo assinado."
+        },
+        {
+          "icon": "flame",
+          "title": "Fogão novo no gás encanado",
+          "t": "A ligação pede mangueira e registro adequados, regulagem e teste de vazamento."
+        },
+        {
+          "icon": "wind",
+          "title": "Cheiro de gás",
+          "t": "Feche o registro geral, abra as janelas e chame um técnico para localizar a origem."
+        },
+        {
+          "icon": "wrench",
+          "title": "Registro com defeito",
+          "t": "Trocamos o registro e testamos a ligação no final."
+        }
+      ],
+      "gasista-barra-da-tijuca": [
+        {
+          "icon": "move",
+          "title": "Cozinha reformada",
+          "t": "Fogão ou cooktop em nova posição exige refazer o trecho de tubulação até o novo ponto."
+        },
+        {
+          "icon": "flame",
+          "title": "Cooktop novo na bancada",
+          "t": "Fazemos a ligação com mangueira e registro adequados e teste de vazamento."
+        },
+        {
+          "icon": "file-check",
+          "title": "O condomínio exige laudo",
+          "t": "Fazemos o teste de estanqueidade e entregamos o laudo assinado."
+        },
+        {
+          "icon": "wind",
+          "title": "Cheiro de gás",
+          "t": "Feche o registro geral, abra as janelas e chame um técnico para localizar a origem."
+        }
+      ],
+      "gasista-recreio": [
+        {
+          "icon": "wrench",
+          "title": "Registro oxidado",
+          "t": "A maresia ataca registros e trechos aparentes da rede. Trocamos a peça e testamos a ligação."
+        },
+        {
+          "icon": "wind",
+          "title": "Cheiro de gás",
+          "t": "Feche o registro geral, abra as janelas e chame um técnico para localizar a origem."
+        },
+        {
+          "icon": "flame",
+          "title": "Fogão ou cooktop novo",
+          "t": "Fazemos a ligação no gás encanado ou no botijão, com teste de vazamento."
+        },
+        {
+          "icon": "file-check",
+          "title": "Falta laudo da instalação",
+          "t": "Fazemos o teste de estanqueidade e entregamos o laudo assinado."
+        }
+      ],
+      "gasista-botafogo": [
+        {
+          "icon": "flame",
+          "title": "Fogão novo e a loja não instala",
+          "t": "Fazemos a ligação no gás encanado, com regulagem e teste de vazamento."
+        },
+        {
+          "icon": "move",
+          "title": "Mudou para apartamento com outro gás",
+          "t": "A conversão adapta o fogão ao gás do novo endereço, sem trocar o aparelho."
+        },
+        {
+          "icon": "wind",
+          "title": "Cheiro de gás",
+          "t": "Feche o registro geral, abra as janelas e chame um técnico para localizar a origem."
+        },
+        {
+          "icon": "file-check",
+          "title": "A administradora pediu laudo",
+          "t": "Fazemos o teste de estanqueidade e entregamos o laudo assinado."
+        }
+      ],
+      "instalacao-de-gas-encanado": [
+        {
+          "icon": "move",
+          "title": "Vai trocar o botijão pelo gás de rua",
+          "t": "O fogão precisa de conversão, e a ligação passa a usar mangueira e registro adequados ao gás encanado."
+        },
+        {
+          "icon": "flame",
+          "title": "Fogão novo e a loja não instala",
+          "t": "A ligação em gás encanado pede montagem correta, regulagem e teste de vazamento."
+        },
+        {
+          "icon": "cable",
+          "title": "Reforma com novos pontos de gás",
+          "t": "Criamos os pontos de fogão, cooktop, forno e aquecedor e testamos a rede no final."
+        },
+        {
+          "icon": "file-check",
+          "title": "Concessionária ou condomínio pediu laudo",
+          "t": "Fazemos o teste de estanqueidade e entregamos o laudo assinado."
+        }
       ]
     },
     "RELACIONADOS": {
@@ -1524,10 +2019,10 @@
         "gasista"
       ],
       "gasista": [
+        "instalacao-de-gas-encanado",
         "remanejamento-de-ponto-de-gas",
         "teste-de-estanqueidade",
-        "substituicao-de-tubulacao-de-gas",
-        "conversao-de-fogao"
+        "substituicao-de-tubulacao-de-gas"
       ],
       "substituicao-de-tubulacao-de-gas": [
         "gasista",
@@ -1542,10 +2037,10 @@
         "instalacao-de-fogao-e-cooktop"
       ],
       "instalacao-de-fogao-e-cooktop": [
-        "conversao-de-fogao",
         "gasista",
         "remanejamento-de-ponto-de-gas",
-        "teste-de-vazamento-de-gas"
+        "teste-de-vazamento-de-gas",
+        "instalacao-de-gas-encanado"
       ],
       "aplicacao-de-resina-em-tubulacao": [
         "teste-de-estanqueidade",
@@ -1605,6 +2100,42 @@
         "instalacao-de-aquecedor-a-gas",
         "conserto-de-aquecedor-a-gas",
         "manutencao-de-aquecedor-a-gas",
+        "teste-de-estanqueidade"
+      ],
+      "gasista-tijuca": [
+        "gasista",
+        "teste-de-estanqueidade",
+        "teste-de-vazamento-de-gas",
+        "instalacao-de-fogao-e-cooktop"
+      ],
+      "gasista-copacabana": [
+        "gasista",
+        "teste-de-estanqueidade",
+        "instalacao-de-fogao-e-cooktop",
+        "remanejamento-de-ponto-de-gas"
+      ],
+      "gasista-barra-da-tijuca": [
+        "gasista",
+        "remanejamento-de-ponto-de-gas",
+        "instalacao-de-fogao-e-cooktop",
+        "teste-de-estanqueidade"
+      ],
+      "gasista-recreio": [
+        "gasista",
+        "teste-de-vazamento-de-gas",
+        "substituicao-de-tubulacao-de-gas",
+        "instalacao-de-fogao-e-cooktop"
+      ],
+      "gasista-botafogo": [
+        "gasista",
+        "instalacao-de-fogao-e-cooktop",
+        "conversao-de-fogao",
+        "teste-de-estanqueidade"
+      ],
+      "instalacao-de-gas-encanado": [
+        "gasista",
+        "instalacao-de-fogao-e-cooktop",
+        "conversao-de-fogao",
         "teste-de-estanqueidade"
       ]
     },
@@ -1935,6 +2466,112 @@
             "nome": "Luciane Caruso"
           }
         ]
+      },
+      "gasista-tijuca": {
+        "titulo": "O que dizem quem nos chamou na Tijuca",
+        "itens": [
+          {
+            "texto": "Depois de ter chamado 3 empresas diferentes e não ter resolvido meu problema, recebi a indicação da Técnico Daniels, onde fui atendido e resolveram meu problema com aquecedor. Indico a todos.",
+            "nome": "LeO Nardo"
+          },
+          {
+            "texto": "Fiz contato por telefone, muito receptivo, esclareceu o que poderia ser o problema. Vieram em casa e resolveu imediatamente o problema, preço justo e com facilidade no pagto.",
+            "nome": "Fernando Bidu"
+          },
+          {
+            "texto": "Experiências sempre positivas. Atendimento pontual e assertivo.",
+            "nome": "Marcelo Mendonça"
+          }
+        ]
+      },
+      "gasista-copacabana": {
+        "titulo": "O que dizem nossos clientes",
+        "itens": [
+          {
+            "texto": "Depois de ter chamado 3 empresas diferentes e não ter resolvido meu problema, recebi a indicação da Técnico Daniels, onde fui atendido e resolveram meu problema com aquecedor. Indico a todos.",
+            "nome": "LeO Nardo"
+          },
+          {
+            "texto": "Só tenho elogios a fazer! Fui indicada por um cliente e agora faz parte dos meus profissionais prediletos. Competentes, responsáveis e honestos. Gostei muito.",
+            "nome": "Mariza Facadio",
+            "quando": "2025"
+          },
+          {
+            "texto": "Experiências sempre positivas. Atendimento pontual e assertivo.",
+            "nome": "Marcelo Mendonça"
+          }
+        ]
+      },
+      "gasista-barra-da-tijuca": {
+        "titulo": "O que dizem quem nos chamou na Barra",
+        "itens": [
+          {
+            "texto": "Depois de ter chamado 3 empresas diferentes e não ter resolvido meu problema, recebi a indicação da Técnico Daniels, onde fui atendido e resolveram meu problema com aquecedor. Indico a todos.",
+            "nome": "LeO Nardo"
+          },
+          {
+            "texto": "Posso resumir o excelente serviço com a palavra COMPETÊNCIA! Parabéns ao técnico Patrick, e a Tecdaniels!",
+            "nome": "Luciane Caruso",
+            "quando": "2025"
+          },
+          {
+            "texto": "Fui bem atendido, com rapidez e eficiência, serviço realizado com garantia!",
+            "nome": "Roberto Fartura"
+          }
+        ]
+      },
+      "gasista-recreio": {
+        "titulo": "O que dizem quem nos chamou no Recreio",
+        "itens": [
+          {
+            "texto": "Posso resumir o excelente serviço com a palavra COMPETÊNCIA! Parabéns ao técnico Patrick, e a Tecdaniels!",
+            "nome": "Luciane Caruso",
+            "quando": "2025"
+          },
+          {
+            "texto": "Ótimo atendimento. Me atenderam super rápido e o serviço de ótima qualidade. Já sou cliente há tempos e não troco por outro.",
+            "nome": "Michelle Ferreira"
+          },
+          {
+            "texto": "Experiências sempre positivas. Atendimento pontual e assertivo.",
+            "nome": "Marcelo Mendonça"
+          }
+        ]
+      },
+      "gasista-botafogo": {
+        "titulo": "O que dizem nossos clientes",
+        "itens": [
+          {
+            "texto": "Depois de ter chamado 3 empresas diferentes e não ter resolvido meu problema, recebi a indicação da Técnico Daniels, onde fui atendido e resolveram meu problema com aquecedor. Indico a todos.",
+            "nome": "LeO Nardo"
+          },
+          {
+            "texto": "Só tenho elogios a fazer! Fui indicada por um cliente e agora faz parte dos meus profissionais prediletos. Competentes, responsáveis e honestos. Gostei muito.",
+            "nome": "Mariza Facadio",
+            "quando": "2025"
+          },
+          {
+            "texto": "Experiências sempre positivas. Atendimento pontual e assertivo.",
+            "nome": "Marcelo Mendonça"
+          }
+        ]
+      },
+      "instalacao-de-gas-encanado": {
+        "titulo": "Quem chamou nosso gasista",
+        "itens": [
+          {
+            "texto": "Profissionais honestos, competentes, comprometidos. Agradeço muito o profissionalismo! Melhor empresa. Me atenderam rápido em JACAREPAGUÁ RJ.",
+            "nome": "Mari Lopes"
+          },
+          {
+            "texto": "Excelente profissional. Pontual, honesto e com orçamentos justos. Recomendo!",
+            "nome": "Eder Silva"
+          },
+          {
+            "texto": "Atendimento personalizado com muita competência. Minha experiência com a empresa tem mais de 5 anos e sempre com presteza quando solicitado.",
+            "nome": "Edson Reis Da Silva"
+          }
+        ]
       }
     },
     "MODELOS": {
@@ -2128,7 +2765,13 @@
       "aquecedor-nao-esquenta-a-agua": "thermometer-snowflake",
       "quanto-custa-conserto-de-aquecedor": "receipt",
       "manutencao-para-condominios": "building-2",
-      "venda-de-aquecedor-a-gas": "shopping-bag"
+      "venda-de-aquecedor-a-gas": "shopping-bag",
+      "gasista-tijuca": "wrench",
+      "gasista-copacabana": "wrench",
+      "gasista-barra-da-tijuca": "wrench",
+      "gasista-recreio": "wrench",
+      "gasista-botafogo": "wrench",
+      "instalacao-de-gas-encanado": "cable"
     },
     "SITUACOES": [
       "pressurizador-lorenzetti",
@@ -2142,7 +2785,13 @@
       "manutencao-para-condominios",
       "teste-de-estanqueidade",
       "gasista",
-      "aplicacao-de-resina-em-tubulacao"
+      "aplicacao-de-resina-em-tubulacao",
+      "gasista-tijuca",
+      "gasista-copacabana",
+      "gasista-barra-da-tijuca",
+      "gasista-recreio",
+      "gasista-botafogo",
+      "instalacao-de-gas-encanado"
     ]
   },
   "bairro": {
@@ -2234,10 +2883,10 @@
         ],
         "ctaTitulo": "Aquecedor com problema na Barra? Fale conosco.",
         "promessa": "Visita técnica em até 24 horas",
-        "atualizado": "2026-11-12",
+        "atualizado": "2026-12-02",
         "gasista": {
           "h2": "Gasista na Barra da Tijuca",
-          "p": "Em apartamento reformado, o <a href=\"/gasista/\">gasista na Barra da Tijuca</a> entra para mudar o ponto de gás da cozinha, ligar o cooktop na bancada nova e fazer o teste de estanqueidade quando o condomínio exige laudo. Também localizamos vazamento com detector e trocamos registro com defeito. O serviço segue a NBR 15526 e os padrões da Naturgy."
+          "p": "Em apartamento reformado, o <a href=\"/gasista-barra-da-tijuca/\">gasista na Barra da Tijuca</a> entra para mudar o ponto de gás da cozinha, ligar o cooktop na bancada nova e fazer o teste de estanqueidade quando o condomínio exige laudo. Também localizamos vazamento com detector e trocamos registro com defeito. O serviço segue a NBR 15526 e os padrões da Naturgy."
         }
       },
       "jacarepagua": {
@@ -2411,10 +3060,10 @@
         ],
         "ctaTitulo": "Aquecedor com problema no Recreio? Fale conosco.",
         "promessa": "Visita técnica em até 24 horas",
-        "atualizado": "2026-10-21",
+        "atualizado": "2026-12-02",
         "gasista": {
           "h2": "Gasista no Recreio dos Bandeirantes",
-          "p": "A mesma maresia que corrói o aquecedor também ataca registros e trechos aparentes da rede de gás. Como <a href=\"/gasista/\">gasista no Recreio</a>, fazemos teste de vazamento com detector, teste de estanqueidade com laudo, troca de registro e de trecho de tubulação, remanejamento de ponto e ligação de fogão e cooktop."
+          "p": "A mesma maresia que corrói o aquecedor também ataca registros e trechos aparentes da rede de gás. Como <a href=\"/gasista-recreio/\">gasista no Recreio</a>, fazemos teste de vazamento com detector, teste de estanqueidade com laudo, troca de registro e de trecho de tubulação, remanejamento de ponto e ligação de fogão e cooktop."
         }
       },
       "freguesia": {
@@ -2752,38 +3401,38 @@
         ],
         "ctaTitulo": "Aquecedor com problema na Tijuca? Fale conosco.",
         "promessa": "Visita técnica em até 24 horas",
-        "atualizado": "2026-11-12",
+        "atualizado": "2026-12-02",
         "gasista": {
           "h2": "Gasista na Tijuca",
-          "p": "Além do aquecedor, fazemos o serviço de <a href=\"/gasista/\">gasista na Tijuca</a> em apartamento, casa e condomínio: teste de estanqueidade com laudo, localização de vazamento com detector, remanejamento de ponto de gás e ligação de fogão e cooktop. Quando o teste aponta perda de pressão, mostramos o trecho com problema e o orçamento do reparo antes de começar."
+          "p": "Além do aquecedor, fazemos o serviço de <a href=\"/gasista-tijuca/\">gasista na Tijuca</a> em apartamento, casa e condomínio: teste de estanqueidade com laudo, localização de vazamento com detector, remanejamento de ponto de gás e ligação de fogão e cooktop. Quando o teste aponta perda de pressão, mostramos o trecho com problema e o orçamento do reparo antes de começar."
         }
       },
       "copacabana": {
-        "seoTitulo": "Gasista e aquecedor a gás em Copacabana | TecDaniel's",
-        "seoDescricao": "Gasista em Copacabana e Zona Sul, com conserto e manutenção de aquecedor a gás em apartamento e condomínio. Visita em até 24h e 90 dias de garantia. WhatsApp.",
+        "seoTitulo": "Conserto de aquecedor a gás em Copacabana | TecDaniel's",
+        "seoDescricao": "Conserto e manutenção de aquecedor a gás em Copacabana e Zona Sul, em apartamento e condomínio, e serviço de gasista. Visita em até 24h. WhatsApp.",
         "nome": "Copacabana",
         "nomeCom": "em Copacabana",
         "nomeDe": "de Copacabana",
         "rotulo": "Copacabana e Zona Sul",
-        "h1": "Gasista e aquecedor a gás em Copacabana e Zona Sul",
-        "resumo": "Gasista para rede de gás, fogão e cooktop, e conserto e manutenção de aquecedor a gás em Copacabana, Leme, Botafogo, Flamengo, Laranjeiras, Ipanema e Leblon.",
+        "h1": "Conserto de aquecedor a gás e gasista em Copacabana e Zona Sul",
+        "resumo": "Conserto, manutenção e instalação de aquecedor a gás e serviço de gasista em Copacabana, Leme, Botafogo, Flamengo, Laranjeiras, Ipanema e Leblon, com visita em até 24 horas.",
         "baseTexto": "Rua Candido Benício 1381, sala 205, Praça Seca. Atendemos Copacabana e a Zona Sul em domicílio.",
-        "h2": "Gasista em Copacabana: rede de gás, fogão e aquecedor pelo mesmo técnico",
-        "p1": "Em Copacabana e na Zona Sul, fazemos serviços de <a href=\"/gasista/\">gasista</a> e de aquecedor a gás em apartamentos e condomínios. Na rede de gás: teste de estanqueidade com laudo pedido pelo condomínio ou pela concessionária, localização de vazamento quando há cheiro de gás, troca de registro, remanejamento de ponto em reforma de cozinha e ligação de fogão e cooktop no gás encanado. O serviço segue a NBR 15526 e os padrões da Naturgy, e termina com teste.",
-        "p2": "O mesmo técnico cuida do aquecedor: <a href=\"/conserto-de-aquecedor-a-gas/\">conserto de aquecedor a gás</a> com diagnóstico antes da troca de peça, <a href=\"/manutencao-de-aquecedor-a-gas/\">manutenção de aquecedor a gás</a> anual e instalação ou troca de aparelho, com a exaustão conferida. Somos <a href=\"/assistencia-tecnica-rinnai/\">assistência técnica autorizada Rinnai</a> e integrados às redes Lorenzetti, Komeco e Rheem.",
+        "h2": "Aquecedor a gás e rede de gás em Copacabana pelo mesmo técnico",
+        "p1": "Em Copacabana e na Zona Sul, fazemos <a href=\"/conserto-de-aquecedor-a-gas/\">conserto de aquecedor a gás</a> com diagnóstico antes da troca de peça, <a href=\"/manutencao-de-aquecedor-a-gas/\">manutenção de aquecedor a gás</a> anual e instalação ou troca de aparelho, com a exaustão conferida. Somos <a href=\"/assistencia-tecnica-rinnai/\">assistência técnica autorizada Rinnai</a> e integrados às redes Lorenzetti, Komeco e Rheem.",
+        "p2": "O mesmo técnico faz o serviço de gasista em apartamentos e condomínios: teste de estanqueidade com laudo pedido pelo condomínio ou pela concessionária, localização de vazamento quando há cheiro de gás, troca de registro, remanejamento de ponto em reforma de cozinha e ligação de fogão e cooktop no gás encanado. O serviço segue a NBR 15526 e os padrões da Naturgy, e termina com teste.",
         "p3": "Atendemos apartamentos, casas e condomínios em Copacabana, Leme, Botafogo, Flamengo, Laranjeiras, Ipanema e Leblon, com nota fiscal e laudo do serviço para a administradora quando necessário. A visita técnica é agendada em até 24 horas.",
         "checklist": [
+          "Conserto de aquecedor a gás",
+          "Manutenção preventiva anual",
+          "Instalação e troca de aparelho",
+          "Assistência autorizada Rinnai",
           "Gasista em Copacabana e Zona Sul",
           "Teste de estanqueidade com laudo",
           "Emergência de cheiro de gás",
           "Remanejamento de ponto de gás",
           "Ligação de fogão e cooktop",
           "Conversão de fogão",
-          "Conserto de aquecedor a gás",
-          "Manutenção preventiva anual",
-          "Instalação e troca de aparelho",
           "Atendimento a condomínio",
-          "Assistência autorizada Rinnai",
           "Garantia de 90 dias no serviço"
         ],
         "introCobertura": "Atendemos Copacabana e os demais bairros da Zona Sul em domicílio, com visita técnica em até 24 horas.",
@@ -2826,7 +3475,7 @@
             "a": "Sim. Atendemos em domicílio em Copacabana, Leme, Botafogo, Flamengo, Laranjeiras, Ipanema e Leblon, para serviço de gasista e para aquecedor a gás, em apartamento, casa e condomínio."
           },
           {
-            "q": "Em quanto tempo o gasista chega em Copacabana?",
+            "q": "Em quanto tempo o técnico chega em Copacabana?",
             "a": "Fazemos a visita técnica em até 24 horas. A equipe sai da nossa base na Praça Seca, em Jacarepaguá, e o horário é combinado pelo WhatsApp."
           },
           {
@@ -2839,10 +3488,10 @@
           }
         ],
         "ctaTitulo": "Precisa de gasista ou aquecedor em Copacabana? Fale conosco.",
-        "atualizado": "2026-11-12",
+        "atualizado": "2026-12-02",
         "gasista": {
           "h2": "Gasista em Copacabana",
-          "p": "Como <a href=\"/teste-de-estanqueidade/\">teste de estanqueidade</a>, remanejamento de ponto, troca de registro e ligação de fogão e cooktop são serviços na rede de gás, só devem ser feitos por técnico, com teste no final. Em Copacabana e na Zona Sul fazemos tudo isso em uma visita, com laudo quando o condomínio ou a concessionária exigem."
+          "p": "Como <a href=\"/teste-de-estanqueidade/\">teste de estanqueidade</a>, remanejamento de ponto, troca de registro e ligação de fogão e cooktop são serviços na rede de gás, só devem ser feitos por técnico, com teste no final. Em Copacabana e na Zona Sul fazemos tudo isso em uma visita, com laudo quando o condomínio ou a concessionária exigem. Veja as páginas de <a href=\"/gasista-copacabana/\">gasista em Copacabana</a> e de <a href=\"/gasista-botafogo/\">gasista em Botafogo</a>."
         },
         "fotos": {
           "olho": "Serviços recentes",

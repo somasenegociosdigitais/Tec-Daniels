@@ -21,7 +21,8 @@ const p = PAGINAS[slug];
 
 const trilha = [
   { nome: 'Início', href: '/' },
-  { nome: 'Serviços', href: '/#todos-os-servicos' },
+  // Páginas locais (ex.: gasista por bairro) apontam para a página-mãe do serviço.
+  p.pai ? { nome: p.pai.nome, href: p.pai.href } : { nome: 'Serviços', href: '/#todos-os-servicos' },
   { nome: p.rotulo },
 ];
 
@@ -60,13 +61,15 @@ const texto = [p.p1, p.p2, p.p3].join(' ');
 const tem = (h) => texto.includes('href="' + h + '"');
 const v = (arr) => arr[[...slug].reduce((s, ch) => s + ch.charCodeAt(0), 0) % arr.length];
 const GAS = ['gasista', 'teste-de-estanqueidade', 'teste-de-vazamento-de-gas', 'substituicao-de-tubulacao-de-gas', 'remanejamento-de-ponto-de-gas', 'aplicacao-de-resina-em-tubulacao', 'conversao-de-fogao', 'instalacao-de-fogao-e-cooktop'];
+// Páginas novas de rede de gás (gasista por bairro e instalação de gás encanado).
+const gasLocal = slug.startsWith('gasista-') || slug === 'instalacao-de-gas-encanado';
 const extras = [];
 if (AQUECEDOR.includes(slug)) {
   if (slug !== 'manutencao-de-aquecedor-a-gas' && !tem('/manutencao-de-aquecedor-a-gas/')) extras.push({ href: '/manutencao-de-aquecedor-a-gas/', txt: slug === 'manutencao-para-condominios' ? 'manutenção do aquecedor do apartamento' : v(['manutenção de aquecedor a gás', 'manutenção preventiva do aquecedor', 'revisão anual do aquecedor a gás']) });
   if (slug !== 'conserto-de-aquecedor-a-gas' && !tem('/conserto-de-aquecedor-a-gas/')) extras.push({ href: '/conserto-de-aquecedor-a-gas/', txt: v(['conserto de aquecedor a gás no Rio', 'conserto do aquecedor a gás', 'conserto de aquecedor a gás de todas as marcas']) });
   if (slug === 'manutencao-de-aquecedor-a-gas' && !tem('/manutencao-para-condominios/')) extras.push({ href: '/manutencao-para-condominios/', txt: 'manutenção para condomínios' });
 }
-if (GAS.includes(slug)) {
+if (GAS.includes(slug) || gasLocal) {
   if (slug !== 'gasista' && !tem('/gasista/')) extras.push({ href: '/gasista/', txt: v(['gasista no Rio de Janeiro', 'serviço de gasista', 'gasista para casa e condomínio']) });
   if (slug !== 'remanejamento-de-ponto-de-gas' && !tem('/remanejamento-de-ponto-de-gas/')) extras.push({ href: '/remanejamento-de-ponto-de-gas/', txt: v(['remanejamento de ponto de gás', 'mudança do ponto de gás', 'troca de lugar do ponto de gás']) });
 }
@@ -79,6 +82,7 @@ const FORM_MARCA = { 'pressurizador-lorenzetti': 'Lorenzetti', 'pressurizador-ko
   atualizado={p.atualizado}
   trilha={trilha}
   servico={p.rotulo}
+  areaServida={p.areaServida || []}
   faq={p.faq}
 >
 
@@ -273,7 +277,7 @@ const FORM_MARCA = { 'pressurizador-lorenzetti': 'Lorenzetti', 'pressurizador-ko
 
 <section class="secao secao--alt" id="orcamento">
 <div class="env">
-<FormContato servicoPadrao={FORM_SERVICO[slug] || ''} marcaPadrao={FORM_MARCA[slug] || ''} />
+<FormContato servicoPadrao={FORM_SERVICO[slug] || (gasLocal ? 'Gasista / rede de gás' : '')} marcaPadrao={FORM_MARCA[slug] || ''} />
 </div>
 </section>
 
