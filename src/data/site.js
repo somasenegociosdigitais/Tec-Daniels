@@ -109,6 +109,7 @@ export const SERVICOS = {
   'dimensionamento-de-aquecedor-a-gas': 'Calcular a litragem ideal',
   'manutencao-para-condominios': 'Condomínios e administradoras',
   'gasista': 'Gasista',
+  'instalacao-de-gas-encanado': 'Instalação de gás encanado',
   'teste-de-estanqueidade': 'Teste de estanqueidade',
   'teste-de-vazamento-de-gas': 'Teste de vazamento de gás',
   'substituicao-de-tubulacao-de-gas': 'Substituição de tubulação de gás',

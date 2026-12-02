@@ -36,6 +36,12 @@ Fatos principais:
 ## Serviços de gás
 
 - [Gasista](https://www.tecdaniels.com.br/gasista/): rede de gás em casa e condomínio, com teste de estanqueidade e laudo.
+- [Instalação de gás encanado](https://www.tecdaniels.com.br/instalacao-de-gas-encanado/): rede interna do medidor até fogão e aquecedor, ligação dos aparelhos, conversão e laudo.
+- [Gasista na Tijuca](https://www.tecdaniels.com.br/gasista-tijuca/): vazamento, laudo de estanqueidade, registro, ponto de gás e fogão na Tijuca e arredores.
+- [Gasista em Copacabana](https://www.tecdaniels.com.br/gasista-copacabana/): rede de gás, fogão e laudo para a administradora em Copacabana e Zona Sul.
+- [Gasista em Botafogo](https://www.tecdaniels.com.br/gasista-botafogo/): ligação de fogão no gás encanado, conversão, vazamento e laudo em Botafogo.
+- [Gasista na Barra da Tijuca](https://www.tecdaniels.com.br/gasista-barra-da-tijuca/): mudança de ponto de gás, cooktop, vazamento e laudo na Barra.
+- [Gasista no Recreio](https://www.tecdaniels.com.br/gasista-recreio/): vazamento, troca de registro e tubulação, fogão e laudo no Recreio e nas Vargens.
 - [Teste de estanqueidade](https://www.tecdaniels.com.br/teste-de-estanqueidade/): teste com manômetro e laudo aceito pela concessionária e pela administradora.
 - [Teste de vazamento de gás](https://www.tecdaniels.com.br/teste-de-vazamento-de-gas/): localização e reparo de vazamento em fogão, aquecedor e tubulação.
 - [Substituição de tubulação de gás](https://www.tecdaniels.com.br/substituicao-de-tubulacao-de-gas/): troca de rede antiga de ferro por cobre.
@@ -55,7 +61,7 @@ Fatos principais:
 - [Barra da Tijuca](https://www.tecdaniels.com.br/aquecedor-a-gas-barra-da-tijuca/)
 - [Recreio dos Bandeirantes](https://www.tecdaniels.com.br/aquecedor-a-gas-recreio-dos-bandeirantes/)
 - [Tijuca](https://www.tecdaniels.com.br/aquecedor-a-gas-tijuca/)
-- [Copacabana e Zona Sul](https://www.tecdaniels.com.br/aquecedor-a-gas-copacabana/): gasista e aquecedor em Copacabana, Leme, Botafogo, Flamengo, Laranjeiras, Ipanema e Leblon.
+- [Copacabana e Zona Sul](https://www.tecdaniels.com.br/aquecedor-a-gas-copacabana/): conserto de aquecedor a gás e gasista em Copacabana, Leme, Botafogo, Flamengo, Laranjeiras, Ipanema e Leblon.
 - [Méier e Zona Norte](https://www.tecdaniels.com.br/aquecedor-a-gas-meier/): Méier, Cachambi, Engenho de Dentro, Todos os Santos e Lins de Vasconcelos.
 - [Campo Grande e Zona Oeste](https://www.tecdaniels.com.br/aquecedor-a-gas-campo-grande/): Campo Grande, Bangu, Realengo e Santa Cruz.
 - [Niterói](https://www.tecdaniels.com.br/aquecedor-a-gas-niteroi/): Icaraí, Santa Rosa, Ingá, Centro e São Francisco; atende também São Gonçalo.

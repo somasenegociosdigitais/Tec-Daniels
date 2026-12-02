@@ -26,6 +26,16 @@ export const FOTOS_POR_PAGINA = {
       { src: '/assets/obras/troca-aquecedor-lorenzetti-lz750bp.webp', alt: 'Aquecedor a gás Lorenzetti LZ 750 BP recém-instalado, com duto de exaustão novo saindo pela janela', legenda: 'Outra troca, com exaustão refeita', retrato: true },
     ],
   },
+  'instalacao-de-gas-encanado': {
+    olho: 'Serviço executado',
+    titulo: 'Rede de gás do medidor até os aparelhos',
+    intro: 'Fotos de atendimentos nossos no Rio de Janeiro.',
+    itens: [
+      { src: '/assets/obras/rede-de-gas-fachada-medidor-cozinha.webp', alt: 'Tubulação de gás subindo pela fachada de um prédio até o apartamento', legenda: 'Rede de gás levada pela fachada até o apartamento', retrato: true },
+      { src: '/assets/obras/remanejamento-ponto-de-gas-cooktop.webp', alt: 'Fogão a gás com a ligação de gás na lateral e registro de fácil acesso', legenda: 'Ponto de gás do fogão, com registro ao lado', retrato: true },
+      { src: '/assets/obras/rede-de-gas-tubulacao-registro.webp', alt: 'Tubulação de gás aparente na parede, com registro', legenda: 'Tubulação aparente, com registro' },
+    ],
+  },
   'gasista': {
     olho: 'Serviço executado',
     titulo: 'Rede de gás refeita, com registro identificado',
