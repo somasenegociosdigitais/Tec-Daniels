@@ -48,7 +48,7 @@ const tem = (h) => texto.includes('href="' + h + '"');
 const v = (arr) => arr[[...slug].reduce((s, ch) => s + ch.charCodeAt(0), 0) % arr.length];
 const extras = [
   { href: '/conserto-de-aquecedor-a-gas/', txt: v(['conserto de aquecedor a gás', 'conserto do aquecedor a gás no Rio']) },
-  { href: '/manutencao-de-aquecedor-a-gas/', txt: v(['manutenção preventiva do aquecedor', 'revisão anual do aquecedor a gás', 'manutenção de aquecedor a gás']) },
+  { href: '/manutencao-de-aquecedor-a-gas/', txt: 'manutenção de aquecedor a gás' },
   { href: '/assistencia-tecnica-rinnai/', txt: v(['assistência técnica autorizada Rinnai', 'autorizada Rinnai no Rio']) },
   { href: '/gasista/', txt: v(['serviço de gasista', 'gasista para rede de gás']) },
   { href: '/remanejamento-de-ponto-de-gas/', txt: v(['remanejamento de ponto de gás', 'mudança do ponto de gás']) },

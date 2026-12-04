@@ -2,7 +2,7 @@
   "servico": {
     "PAGINAS": {
       "conserto-de-aquecedor-a-gas": {
-        "seoTitulo": "Conserto de aquecedor a gás no Rio de Janeiro | TecDaniel's",
+        "seoTitulo": "Conserto de aquecedor a gás no Rio de Janeiro (RJ) | TecDaniel's",
         "seoDescricao": "Conserto de aquecedor a gás no Rio, de todas as marcas: preço fechado antes do serviço, técnico em até 24h e 90 dias de garantia. Chame no WhatsApp.",
         "rotulo": "Conserto de aquecedor a gás",
         "curto": "Não acende, não esquenta ou apresenta falhas durante o banho.",
@@ -55,7 +55,32 @@
             "a": "Sim, o serviço tem garantia de 90 dias, com peças originais."
           }
         ],
-        "atualizado": "2026-11-16"
+        "atualizado": "2026-12-04",
+        "secoes": [
+          {
+            "h2": "Conserto de aquecedor a gás por bairro do Rio de Janeiro",
+            "ps": [
+              "Atendemos em domicílio em todo o Rio de Janeiro (RJ), no Grande Rio e na Baixada Fluminense. Cada bairro tem uma página com os prédios, o tipo de gás e os defeitos mais comuns da região:"
+            ],
+            "lista": [
+              "<a href=\"/aquecedor-a-gas-barra-da-tijuca/\">conserto de aquecedor a gás na Barra da Tijuca</a>",
+              "<a href=\"/aquecedor-a-gas-jacarepagua/\">conserto de aquecedor a gás em Jacarepaguá</a>",
+              "<a href=\"/aquecedor-a-gas-recreio-dos-bandeirantes/\">conserto de aquecedor a gás no Recreio</a>",
+              "<a href=\"/aquecedor-a-gas-freguesia/\">conserto de aquecedor a gás na Freguesia</a>",
+              "<a href=\"/aquecedor-a-gas-taquara/\">conserto de aquecedor a gás na Taquara</a>",
+              "<a href=\"/aquecedor-a-gas-vila-valqueire/\">conserto de aquecedor a gás em Vila Valqueire</a>",
+              "<a href=\"/aquecedor-a-gas-tijuca/\">conserto de aquecedor a gás na Tijuca</a>",
+              "<a href=\"/aquecedor-a-gas-copacabana/\">conserto de aquecedor a gás em Copacabana</a>",
+              "<a href=\"/aquecedor-a-gas-meier/\">conserto de aquecedor a gás no Méier</a>",
+              "<a href=\"/aquecedor-a-gas-campo-grande/\">conserto de aquecedor a gás em Campo Grande</a>",
+              "<a href=\"/aquecedor-a-gas-niteroi/\">conserto de aquecedor a gás em Niterói</a>",
+              "<a href=\"/aquecedor-a-gas-baixada-fluminense/\">conserto de aquecedor a gás na Baixada Fluminense</a>"
+            ],
+            "depois": [
+              "Não achou o seu bairro? Veja a <a href=\"/area-de-atendimento/\">área de atendimento</a> completa ou chame no WhatsApp: informamos na hora se o técnico chega até você."
+            ]
+          }
+        ]
       },
       "manutencao-de-aquecedor-a-gas": {
         "seoTitulo": "Manutenção de aquecedor a gás no Rio | TecDaniel's",
@@ -185,7 +210,7 @@
       },
       "instalacao-de-aquecedor-a-gas": {
         "seoTitulo": "Instalação de aquecedor a gás no Rio | TecDaniel's",
-        "seoDescricao": "Instalação de aquecedor a gás no Rio, dimensionada pelos pontos de água, com exaustão, teste de vazamento e padrão Naturgy. 90 dias de garantia. WhatsApp.",
+        "seoDescricao": "Instalador de aquecedor a gás no Rio: instalação dimensionada pelos pontos de água, com exaustão, teste de vazamento e padrão Naturgy. 90 dias de garantia.",
         "rotulo": "Instalação de aquecedor a gás",
         "curto": "Dimensionamento, instalação, exaustão e ligação conforme norma.",
         "h1": "Instalação de aquecedor a gás no Rio de Janeiro",
@@ -229,7 +254,23 @@
             "a": "Sim. Trabalhamos com as principais marcas e fazemos a venda com instalação, indicando o modelo dimensionado para o seu consumo."
           }
         ],
-        "atualizado": "2026-11-25"
+        "atualizado": "2026-12-04",
+        "secoes": [
+          {
+            "h2": "Por que chamar um instalador de aquecedor a gás",
+            "ps": [
+              "Aquecedor a gás mal instalado é causa comum de aparelho que apaga no banho, água que não esquenta e cheiro de gás. O instalador de aquecedor a gás confere três pontos que definem a segurança e o rendimento do aparelho:"
+            ],
+            "lista": [
+              "Gás: tubulação, registro e pressão corretos para o tipo de gás do imóvel (encanado ou botijão).",
+              "Exaustão: chaminé no diâmetro pedido pelo fabricante e ventilação permanente no ambiente.",
+              "Água: ligação na pressão certa para os pontos que vão ser usados ao mesmo tempo."
+            ],
+            "depois": [
+              "Seguir o manual do fabricante na instalação também ajuda a preservar a garantia de fábrica do aquecedor. Se o ponto de gás estiver em outro lugar, fazemos o <a href=\"/remanejamento-de-ponto-de-gas/\">remanejamento de ponto de gás</a> na mesma obra."
+            ]
+          }
+        ]
       },
       "teste-de-estanqueidade": {
         "seoTitulo": "Teste de estanqueidade de gás no Rio | TecDaniel's",
@@ -472,7 +513,29 @@
             "a": "Sim. Todo remanejamento termina com teste de estanqueidade e laudo assinado do trecho executado."
           }
         ],
-        "atualizado": "2026-12-03"
+        "atualizado": "2026-12-04",
+        "secoes": [
+          {
+            "h2": "Quando é preciso mudar o ponto de gás?",
+            "lista": [
+              "Reforma de cozinha em que o fogão muda de parede ou o <a href=\"/instalacao-de-fogao-e-cooktop/\">cooktop</a> vai para a bancada.",
+              "Troca ou reposicionamento do aquecedor, inclusive na <a href=\"/instalacao-de-aquecedor-a-gas/\">instalação de aquecedor a gás</a> novo.",
+              "Novo ponto para forno embutido ou churrasqueira.",
+              "Imóvel que passou do botijão para o gás encanado, junto com a <a href=\"/conversao-de-fogao/\">conversão do fogão</a>."
+            ]
+          },
+          {
+            "h2": "Como é feito o remanejamento de ponto de gás, passo a passo",
+            "ordenada": true,
+            "lista": [
+              "Avaliamos a posição nova do aparelho e o caminho da tubulação desde o registro.",
+              "Definimos o trajeto com o menor trecho e a menor quebra possível, embutido ou aparente.",
+              "Executamos a tubulação em cobre e instalamos o registro no ponto novo.",
+              "Lacramos o ponto antigo com segurança.",
+              "Fazemos o teste de estanqueidade de toda a rede e entregamos o laudo do trecho executado."
+            ]
+          }
+        ]
       },
       "substituicao-de-tubulacao-de-gas": {
         "seoTitulo": "Substituição de tubulação de gás no Rio | TecDaniel's",
@@ -531,7 +594,7 @@
         "resumo": "Instalação de fogão de piso, cooktop e forno embutido no gás encanado ou GLP, com mangueira e registro adequados, regulagem da chama e teste de vazamento.",
         "h2": "Fogão e cooktop a gás encanado (gás de rua) ou botijão: instalação por gasista, com ligação e teste",
         "p1": "A ligação do fogão precisa de materiais adequados ao tipo de gás e uma montagem correta. Instalamos mangueira e registro apropriados, fazemos a ligação conforme as condições do imóvel e terminamos com <a href=\"/teste-de-vazamento-de-gas/\">teste de vazamento</a>.",
-        "p2": "Instalamos fogão de piso, cooktop e forno embutido de marcas como Electrolux, Brastemp, Consul, Atlas, Itatiaia e Esmaltec, entre outras. Se o aparelho estiver configurado para outro tipo de gás, fazemos a conversão dos injetores. Se o ponto estiver em outra posição, também podemos fazer o remanejamento.",
+        "p2": "Instalamos fogão de piso, cooktop e forno embutido de marcas como Electrolux, Brastemp, Consul, Atlas, Itatiaia e Esmaltec, entre outras. Se o aparelho estiver configurado para outro tipo de gás, fazemos a <a href=\"/conversao-de-fogao/\">conversão de fogão</a>, com a troca dos injetores. Se o ponto estiver em outra posição, também podemos fazer o <a href=\"/remanejamento-de-ponto-de-gas/\">remanejamento de ponto de gás</a>.",
         "p3": "Atendemos instalações em gás encanado e botijão, para residências, condomínios e pontos comerciais no Rio, Grande Rio e Baixada Fluminense.",
         "checklist": [
           "Instalação de fogão de piso",
@@ -576,7 +639,21 @@
             "a": "Pode, desde que a instalação permita uma derivação adequada e haja registro para cada aparelho. Avaliamos o ponto antes da execução."
           }
         ],
-        "atualizado": "2026-11-12"
+        "atualizado": "2026-12-04",
+        "secoes": [
+          {
+            "h2": "Instalação de cooktop: o que conferir antes",
+            "lista": [
+              "Ponto de gás e registro embaixo da bancada, em local de fácil acesso.",
+              "Recorte da pedra nas medidas indicadas no manual do cooktop.",
+              "Tipo de gás do aparelho igual ao do imóvel; se for diferente, a conversão é feita na instalação.",
+              "Tomada próxima, nos modelos com acendimento elétrico."
+            ],
+            "depois": [
+              "Terminamos a instalação do cooktop com a regulagem das chamas e o teste de vazamento."
+            ]
+          }
+        ]
       },
       "aplicacao-de-resina-em-tubulacao": {
         "seoTitulo": "Resina em tubulação de gás no Rio de Janeiro | TecDaniel's",
@@ -740,7 +817,7 @@
         "h2": "Conversão de fogão feita na sua casa",
         "p1": "Mudou de endereço e encontrou outro tipo de gás? Converter o fogão para gás de rua é o pedido mais comum. A conversão permite adaptar o aparelho sem comprar um fogão novo. Trocamos os injetores adequados ao gás de destino, ajustamos a entrada de ar e regulamos a chama. O serviço pode ser feito de GLP (botijão) para gás natural, o gás de rua ou gás encanado, ou no sentido inverso.",
         "p2": "Convertemos fogão de piso, <a href=\"/instalacao-de-fogao-e-cooktop/\">cooktop</a> e forno embutido de marcas como Electrolux, Brastemp, Consul, Atlas, Itatiaia, Dako e Esmaltec, entre outras. Após a conversão, testamos a ligação e regulamos as chamas para que o aparelho funcione corretamente.",
-        "p3": "Se a instalação também precisar de um novo ponto de gás, podemos fazer o remanejamento e executar a ligação em tubulação adequada.",
+        "p3": "Se a instalação também precisar de um novo ponto de gás, podemos fazer o <a href=\"/remanejamento-de-ponto-de-gas/\">remanejamento de ponto de gás</a> e executar a ligação em tubulação adequada.",
         "checklist": [
           "Conversão de GLP para gás natural",
           "Conversão de gás natural para botijão",
@@ -792,7 +869,19 @@
             "a": "Sim. Trabalhamos com todas as marcas, nos dois sentidos: do botijão para o gás encanado e do encanado para o GLP."
           }
         ],
-        "atualizado": "2026-11-12"
+        "atualizado": "2026-12-04",
+        "secoes": [
+          {
+            "h2": "Como é feita a conversão de fogão, passo a passo",
+            "ordenada": true,
+            "lista": [
+              "Confirmamos o tipo de gás do imóvel: gás natural (encanado) ou GLP (botijão).",
+              "Trocamos os injetores dos queimadores pelos do gás de destino.",
+              "Ajustamos a entrada de ar e a chama mínima de cada boca e do forno.",
+              "Testamos a ligação contra vazamento e conferimos a chama azul e estável."
+            ]
+          }
+        ]
       },
       "aquecedor-de-fluxo-balanceado": {
         "seoTitulo": "Aquecedor de fluxo balanceado no Rio | TecDaniel's",
@@ -3068,7 +3157,7 @@
         "distancia": "um trajeto direto",
         "h2": "Maresia acelera a corrosão: a instalação e a revisão fazem diferença",
         "p1": "No Recreio, o <a href=\"/conserto-de-aquecedor-a-gas/\">conserto de aquecedor a gás</a> muitas vezes envolve corrosão provocada pela maresia. Aparelhos instalados em áreas externas ou varandas abertas ficam mais expostos, e a oxidação pode atingir carcaça, parafusos e componentes do trocador de calor.",
-        "p2": "Por isso, aparelhos expostos à maresia podem precisar de revisão a cada seis meses, em vez da <a href=\"/manutencao-de-aquecedor-a-gas/\">revisão anual</a>. O local de instalação também importa: proteger o equipamento da brisa direta reduz a exposição e ajuda a preservar seus componentes.",
+        "p2": "Por isso, aparelhos expostos à maresia podem precisar de revisão a cada seis meses, em vez da revisão anual, na <a href=\"/manutencao-de-aquecedor-a-gas/\">manutenção de aquecedor a gás</a>. O local de instalação também importa: proteger o equipamento da brisa direta reduz a exposição e ajuda a preservar seus componentes.",
         "p3": "Nas casas de condomínio da Gleba e nos prédios da orla, indicamos revisão a cada seis meses em vez de uma vez por ano. O intervalo menor é o que segura a oxidação antes de ela chegar ao trocador de calor.",
         "checklist": [
           "Conserto de aquecedor a gás",
@@ -3140,7 +3229,7 @@
         ],
         "ctaTitulo": "Aquecedor com problema no Recreio? Fale conosco.",
         "promessa": "Visita técnica em até 24 horas",
-        "atualizado": "2026-12-02",
+        "atualizado": "2026-12-04",
         "gasista": {
           "h2": "Gasista no Recreio dos Bandeirantes",
           "p": "A mesma maresia que corrói o aquecedor também ataca registros e trechos aparentes da rede de gás. Como <a href=\"/gasista-recreio/\">gasista no Recreio</a>, fazemos teste de vazamento com detector, teste de estanqueidade com laudo, troca de registro e de trecho de tubulação, remanejamento de ponto e ligação de fogão e cooktop."
@@ -4492,8 +4581,8 @@
           "Visita em até 24 horas"
         ],
         "h2": "Assistência Rinnai autorizada, com peça original",
-        "p1": "Assistência técnica Rinnai autorizada no Rio de Janeiro para quem precisa consertar, revisar ou instalar um aquecedor da marca. Trabalhamos conforme os procedimentos do fabricante e utilizamos peças originais, ajudando a preservar a garantia do aparelho.",
-        "p2": "Atendemos problemas como aquecedor que não acende, <a href=\"/aquecedor-nao-esquenta-a-agua/\">água fria</a>, temperatura oscilando, código de erro no display, chama instável e <a href=\"/blog/aquecedor-apaga-durante-o-banho/\">aquecedor que desarma no meio do banho</a>. Também fazemos <a href=\"/manutencao-de-aquecedor-a-gas/\">revisão anual</a>, instalação de <a href=\"/venda-de-aquecedor-a-gas/\">aparelho novo</a> com dimensionamento e conversão entre botijão e gás encanado.",
+        "p1": "Conserto e manutenção de aquecedor Rinnai no Rio de Janeiro, com assistência técnica autorizada Rinnai, para quem precisa consertar, revisar ou instalar um aquecedor da marca. Trabalhamos conforme os procedimentos do fabricante e utilizamos peças originais, ajudando a preservar a garantia do aparelho.",
+        "p2": "Atendemos problemas como aquecedor que não acende, <a href=\"/aquecedor-nao-esquenta-a-agua/\">água fria</a>, temperatura oscilando, código de erro no display, chama instável e <a href=\"/blog/aquecedor-apaga-durante-o-banho/\">aquecedor que desarma no meio do banho</a>. Também fazemos revisão anual (<a href=\"/manutencao-de-aquecedor-a-gas/\">manutenção de aquecedor a gás</a>), instalação de <a href=\"/venda-de-aquecedor-a-gas/\">aparelho novo</a> com dimensionamento e conversão entre botijão e gás encanado.",
         "p3": "Ainda vai comprar? Antes de escolher o modelo, avaliamos quantos pontos de água podem funcionar ao mesmo tempo. Um aparelho de 15 litros não atende dois chuveiros simultaneamente, enquanto um de 35 litros pode ser desnecessário para um apartamento pequeno.",
         "tituloChecklist": "O atendimento Rinnai inclui",
         "checklist": [
@@ -4593,7 +4682,7 @@
           }
         ],
         "ctaTitulo": "Aquecedor Rinnai com problema? Fale com a autorizada.",
-        "atualizado": "2026-11-16"
+        "atualizado": "2026-12-04"
       },
       "lorenzetti": {
         "seoTitulo": "Conserto e manutenção de aquecedor Lorenzetti no Rio | TecDaniel's",
@@ -4608,8 +4697,8 @@
           "Visita em até 24 horas"
         ],
         "h2": "Aquecedor Lorenzetti: conserto, revisão e instalação",
-        "p1": "Assistência técnica de aquecedor Lorenzetti no Rio de Janeiro para problemas como aparelho que não acende, água morna, chama amarela e <a href=\"/blog/aquecedor-apaga-durante-o-banho/\">aquecedor que apaga durante o banho</a>. Atendemos modelos como LZ 750BP, LZ 1600D e LZ 2000, com diagnóstico direcionado para cada aparelho.",
-        "p2": "Fazemos conserto, <a href=\"/manutencao-de-aquecedor-a-gas/\">revisão anual</a>, instalação e substituição de aquecedores. Também verificamos a pressão de água, uma causa comum de falha que pode ser confundida com defeito no aparelho quando o sensor de fluxo não consegue acionar.",
+        "p1": "Conserto e manutenção de aquecedor Lorenzetti no Rio de Janeiro para problemas como aparelho que não acende, água morna, chama amarela e <a href=\"/blog/aquecedor-apaga-durante-o-banho/\">aquecedor que apaga durante o banho</a>. Atendemos modelos como LZ 750BP, LZ 1600D e LZ 2000, com diagnóstico direcionado para cada aparelho.",
+        "p2": "Fazemos conserto, revisão anual (<a href=\"/manutencao-de-aquecedor-a-gas/\">manutenção de aquecedor a gás</a>), instalação e substituição de aquecedores. Também verificamos a pressão de água, uma causa comum de falha que pode ser confundida com defeito no aparelho quando o sensor de fluxo não consegue acionar.",
         "p3": "Nosso atendimento é voltado principalmente à linha a gás. Para aquecedores elétricos de torneira e de ponto da marca, avaliamos o modelo antes de agendar para evitar um reparo que não compense financeiramente.",
         "tituloChecklist": "O atendimento Lorenzetti inclui",
         "checklist": [
@@ -4709,7 +4798,7 @@
           }
         ],
         "ctaTitulo": "Aquecedor Lorenzetti com defeito? Fale conosco.",
-        "atualizado": "2026-11-16"
+        "atualizado": "2026-12-04"
       },
       "komeco": {
         "seoTitulo": "Conserto e manutenção de aquecedor Komeco no Rio | TecDaniel's",
@@ -4949,7 +5038,7 @@
         ],
         "h2": "Bosch e Junkers: diagnóstico para modelos antigos e atuais",
         "p1": "Assistência técnica de aquecedor Bosch no Rio de Janeiro para aparelhos Bosch e Junkers de diferentes gerações. Nos modelos com piloto, verificamos itens como termopar e injetor. Nos aparelhos eletrônicos, avaliamos eletrodo, sensores e placa.",
-        "p2": "Fazemos conserto, <a href=\"/manutencao-de-aquecedor-a-gas/\">revisão anual</a>, instalação e conversão entre botijão e gás encanado. Quando o aparelho é antigo, comparamos o custo das peças e da mão de obra com o investimento em um <a href=\"/venda-de-aquecedor-a-gas/\">aquecedor novo</a> instalado.",
+        "p2": "Fazemos conserto, revisão anual (<a href=\"/manutencao-de-aquecedor-a-gas/\">manutenção de aquecedor a gás</a>), instalação e conversão entre botijão e gás encanado. Quando o aparelho é antigo, comparamos o custo das peças e da mão de obra com o investimento em um <a href=\"/venda-de-aquecedor-a-gas/\">aquecedor novo</a> instalado.",
         "p3": "Atendemos aquecedores Bosch e Junkers em residências, condomínios e pontos comerciais, incluindo modelos de piloto e de ignição eletrônica.",
         "tituloChecklist": "O atendimento Bosch inclui",
         "checklist": [
@@ -5037,7 +5126,7 @@
           }
         ],
         "ctaTitulo": "Aquecedor Bosch ou Junkers? Fale conosco.",
-        "atualizado": "2026-10-21"
+        "atualizado": "2026-12-04"
       },
       "orbis": {
         "seoTitulo": "Assistência técnica Orbis no Rio de Janeiro | TecDaniel's",

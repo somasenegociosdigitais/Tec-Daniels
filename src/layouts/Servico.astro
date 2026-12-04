@@ -65,7 +65,7 @@ const GAS = ['gasista', 'teste-de-estanqueidade', 'teste-de-vazamento-de-gas', '
 const gasLocal = slug.startsWith('gasista-') || slug === 'instalacao-de-gas-encanado';
 const extras = [];
 if (AQUECEDOR.includes(slug)) {
-  if (slug !== 'manutencao-de-aquecedor-a-gas' && !tem('/manutencao-de-aquecedor-a-gas/')) extras.push({ href: '/manutencao-de-aquecedor-a-gas/', txt: slug === 'manutencao-para-condominios' ? 'manutenção do aquecedor do apartamento' : v(['manutenção de aquecedor a gás', 'manutenção preventiva do aquecedor', 'revisão anual do aquecedor a gás']) });
+  if (slug !== 'manutencao-de-aquecedor-a-gas' && !tem('/manutencao-de-aquecedor-a-gas/')) extras.push({ href: '/manutencao-de-aquecedor-a-gas/', txt: slug === 'manutencao-para-condominios' ? 'manutenção do aquecedor do apartamento' : 'manutenção de aquecedor a gás' });
   if (slug !== 'conserto-de-aquecedor-a-gas' && !tem('/conserto-de-aquecedor-a-gas/')) extras.push({ href: '/conserto-de-aquecedor-a-gas/', txt: v(['conserto de aquecedor a gás no Rio', 'conserto do aquecedor a gás', 'conserto de aquecedor a gás de todas as marcas']) });
   if (slug === 'manutencao-de-aquecedor-a-gas' && !tem('/manutencao-para-condominios/')) extras.push({ href: '/manutencao-para-condominios/', txt: 'manutenção para condomínios' });
 }
