@@ -1,0 +1,24 @@
+---
+/** Seções extras de conteúdo (opcionais), em formato pergunta + resposta.
+ *  Cada item: { h2, ps?: [html], lista?: [html], ordenada?: bool, depois?: [html] }.
+ *  Usadas nas páginas de serviço e de bairro que precisam de mais profundidade. */
+const { itens = [] } = Astro.props;
+---
+{itens.length > 0 && (
+<section class="secao secao--curta" style="border-top:var(--bw-hair) solid var(--border-hairline)">
+<div class="env secoes-extras">
+{itens.map((s) => (
+  <div class="secoes-extras__item">
+  <h2 class="t-h3">{s.h2}</h2>
+  <div class="prosa">
+  {(s.ps || []).map((t) => (<p set:html={t}></p>))}
+  {s.lista && (s.ordenada
+    ? <ol>{s.lista.map((t) => (<li set:html={t}></li>))}</ol>
+    : <ul>{s.lista.map((t) => (<li set:html={t}></li>))}</ul>)}
+  {(s.depois || []).map((t) => (<p set:html={t}></p>))}
+  </div>
+  </div>
+))}
+</div>
+</section>
+)}
