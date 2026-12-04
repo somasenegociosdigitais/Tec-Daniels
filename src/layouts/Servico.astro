@@ -57,7 +57,8 @@ const FORM_SERVICO = {
 };
 // Fase 2 (21/10/2026): links no corpo para as páginas de dinheiro.
 // No máximo 1 link por destino no corpo: se o texto (p1-p3) já linka, a nota não repete.
-const texto = [p.p1, p.p2, p.p3].join(' ');
+const secoes = p.secoes || [];
+const texto = [p.p1, p.p2, p.p3, ...secoes.flatMap((s) => [...(s.ps || []), ...(s.lista || []), ...(s.depois || [])])].join(' ');
 const tem = (h) => texto.includes('href="' + h + '"');
 const v = (arr) => arr[[...slug].reduce((s, ch) => s + ch.charCodeAt(0), 0) % arr.length];
 const GAS = ['gasista', 'teste-de-estanqueidade', 'teste-de-vazamento-de-gas', 'substituicao-de-tubulacao-de-gas', 'remanejamento-de-ponto-de-gas', 'aplicacao-de-resina-em-tubulacao', 'conversao-de-fogao', 'instalacao-de-fogao-e-cooktop'];
@@ -160,6 +161,23 @@ const FORM_MARCA = { 'pressurizador-lorenzetti': 'Lorenzetti', 'pressurizador-ko
 </div>
 </div>
 </section>
+
+{secoes.length > 0 && (
+<section class="secao" style="padding-top:0">
+<div class="env pil" style="gap:var(--sp-9)">
+{secoes.map((s) => (
+  <div class="prosa">
+  <h2 class="t-h2">{s.h2}</h2>
+  {(s.ps || []).map((t) => (<p set:html={t}></p>))}
+  {s.lista && (s.ordenada
+    ? (<ol class="prosa__lista">{s.lista.map((t) => (<li set:html={t}></li>))}</ol>)
+    : (<ul class="prosa__lista">{s.lista.map((t) => (<li set:html={t}></li>))}</ul>))}
+  {(s.depois || []).map((t) => (<p set:html={t}></p>))}
+  </div>
+))}
+</div>
+</section>
+)}
 
 {p.temPrecos && (
 <section class="secao secao--alt">
