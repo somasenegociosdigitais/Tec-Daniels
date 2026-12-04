@@ -357,6 +357,8 @@ a:hover{color:var(--accent-strong)}
 /* --- Texto + cartão de checklist -------------------------------------- */
 .texto-e-lista{display:grid;gap:var(--sp-10);align-items:start}
 @media (min-width:901px){.texto-e-lista{grid-template-columns:1.25fr .75fr}}
+.prosa__lista{display:flex;flex-direction:column;gap:var(--sp-3);padding-left:1.4em}
+.prosa__lista li::marker{color:var(--accent-strong);font-weight:700}
 .prosa__nota{padding-top:var(--sp-1);border-top:var(--bw-hair) solid var(--border-hairline)}
 .lista-cartao{background:var(--surface-card);border:var(--bw-hair) solid var(--border-hairline);border-radius:var(--r-md);box-shadow:var(--shadow-card);padding:var(--sp-6);align-self:start}
 .lista-cartao ul{list-style:none;margin:var(--sp-4) 0 0;padding:0;display:flex;flex-direction:column;gap:var(--sp-3)}

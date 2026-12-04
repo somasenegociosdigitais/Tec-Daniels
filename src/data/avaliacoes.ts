@@ -4,10 +4,10 @@
 // empresa marcar as próprias avaliações).
 export const AVALIACOES = {
   nota: '5,0',
-  total: 80,
-  atualizadoEm: '2026-11-09',
+  total: 79,
+  atualizadoEm: '2026-12-04',
   link: 'https://g.page/r/CeRlLWupLbrsEBM',
 };
 
-// "Nota 5,0 no Google · 80 avaliações"
+// "Nota 5,0 no Google · 79 avaliações"
 export const TEXTO_NOTA = `Nota ${AVALIACOES.nota} no Google · ${AVALIACOES.total} avaliações`;
