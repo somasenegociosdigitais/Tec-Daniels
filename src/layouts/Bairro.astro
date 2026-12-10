@@ -110,7 +110,7 @@ const extras = [
 <p set:html={b.p1}></p>
 <p set:html={b.p2}></p>
 <p set:html={b.p3}></p>
-<p class="prosa__nota">Atendemos além deste bairro — conheça <a href="/"><b>todos os nossos serviços de aquecedor a gás no Rio de Janeiro</b></a>.{extras.length > 0 && (<Fragment> {b.nomeCom.charAt(0).toUpperCase() + b.nomeCom.slice(1)}, fazemos também {extras.map((e, i) => (<Fragment>{i > 0 && (i === extras.length - 1 ? ' e ' : ', ')}<a href={e.href}>{e.txt}</a></Fragment>))}.</Fragment>)}</p>
+<p class="prosa__nota">Atendemos além deste bairro — conheça <a href="/"><b>todos os nossos serviços de aquecedor a gás no Rio de Janeiro</b></a>.{extras.length > 0 && (<Fragment>{' '}{b.nomeCom.charAt(0).toUpperCase() + b.nomeCom.slice(1)}, fazemos também {extras.map((e, i) => (<Fragment>{i > 0 && (i === extras.length - 1 ? ' e ' : ', ')}<a href={e.href}>{e.txt}</a></Fragment>))}.</Fragment>)}</p>
 </div>
 <div class="lista-cartao" style="gap:18px">
 <h3 class="t-h3" style="font-size:var(--fs-h4)">Atendimento {b.nomeCom}</h3>
