@@ -79,6 +79,26 @@ O que fazer: fechar a água quente e esperar alguns segundos; abrir só a água 
 
 Os códigos variam entre modelos. Fontes: manuais Rinnai REU2402FEC1 e REUE351FEA/FEC, Komeco KO 26D Home e KO 12M, Lorenzetti LZ 1600DE.
 
+## Códigos de erro do aquecedor Rinnai
+URL: https://www.tecdaniels.com.br/blog/erro-11-rinnai/
+
+Resposta rápida: o código no visor do Rinnai digital aponta a parte do aparelho com problema. Feche a água quente e abra de novo (ou desligue e ligue na tecla). Se o código voltar, feche os registros de gás e água, tire da tomada e chame a assistência.
+
+| Código (REU-E17, E21, E27, E33, E35 e REU2402FEC1) | Significado no manual |
+|---|---|
+| 02 | Desligamento pelo temporizador (60 minutos) |
+| 10 | Problema na ventoinha ou obstrução no fluxo |
+| 11 | Não acendeu: falta de gás após 3 tentativas |
+| 12 | Em uso, desligou por falta de gás |
+| 14 | Fusível rompido ou termostato |
+| 16 | Água acima de 97 ºC |
+| 32 | Termistor com problema |
+| 52 | Conector solto da válvula moduladora de chama (POV) |
+| 61 | Conector solto da ventoinha |
+| 72 | Sensor de chama com problema |
+
+No REU-E151 FEH os códigos vão de E0 a E8 (E1 ignição sem gás, E2 sensor de chama ou falta de gás em uso, E5 ventoinha, E6 água acima de 80 ºC, E8 chaminé obstruída, En temporizador). Os modelos mecânicos REU-M não têm visor.
+
 ## Chaminé para aquecedor a gás
 URL: https://www.tecdaniels.com.br/blog/chamine-para-aquecedor/
 
