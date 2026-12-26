@@ -14,6 +14,7 @@ import conteudo from '../data/conteudo.json';
 import FotosObra from '../components/FotosObra.astro';
 import { FOTOS_POR_PAGINA } from '../data/fotos.js';
 import FormContato from '../components/FormContato.astro';
+import SecoesExtras from '../components/SecoesExtras.astro';
 
 const { slug } = Astro.props;
 const { PAGINAS, SINAIS, RELACIONADOS, AVALIACOES, MODELOS, ICONES, SITUACOES } = conteudo.servico;
@@ -57,8 +58,8 @@ const FORM_SERVICO = {
 };
 // Fase 2 (21/10/2026): links no corpo para as páginas de dinheiro.
 // No máximo 1 link por destino no corpo: se o texto (p1-p3) já linka, a nota não repete.
-const secoes = p.secoes || [];
-const texto = [p.p1, p.p2, p.p3, ...secoes.flatMap((s) => [...(s.ps || []), ...(s.lista || []), ...(s.depois || [])])].join(' ');
+const textoSecoes = (p.secoes || []).flatMap((x) => [...(x.ps || []), ...(x.lista || []), ...(x.depois || [])]);
+const texto = [p.p1, p.p2, p.p3, ...textoSecoes].join(' ');
 const tem = (h) => texto.includes('href="' + h + '"');
 const v = (arr) => arr[[...slug].reduce((s, ch) => s + ch.charCodeAt(0), 0) % arr.length];
 const GAS = ['gasista', 'teste-de-estanqueidade', 'teste-de-vazamento-de-gas', 'substituicao-de-tubulacao-de-gas', 'remanejamento-de-ponto-de-gas', 'aplicacao-de-resina-em-tubulacao', 'conversao-de-fogao', 'instalacao-de-fogao-e-cooktop'];
@@ -66,7 +67,7 @@ const GAS = ['gasista', 'teste-de-estanqueidade', 'teste-de-vazamento-de-gas', '
 const gasLocal = slug.startsWith('gasista-') || slug === 'instalacao-de-gas-encanado';
 const extras = [];
 if (AQUECEDOR.includes(slug)) {
-  if (slug !== 'manutencao-de-aquecedor-a-gas' && !tem('/manutencao-de-aquecedor-a-gas/')) extras.push({ href: '/manutencao-de-aquecedor-a-gas/', txt: slug === 'manutencao-para-condominios' ? 'manutenção do aquecedor do apartamento' : 'manutenção de aquecedor a gás' });
+  if (slug !== 'manutencao-de-aquecedor-a-gas' && !tem('/manutencao-de-aquecedor-a-gas/')) extras.push({ href: '/manutencao-de-aquecedor-a-gas/', txt: slug === 'manutencao-para-condominios' ? 'manutenção do aquecedor do apartamento' : v(['manutenção de aquecedor a gás', 'manutenção preventiva do aquecedor', 'revisão anual do aquecedor a gás']) });
   if (slug !== 'conserto-de-aquecedor-a-gas' && !tem('/conserto-de-aquecedor-a-gas/')) extras.push({ href: '/conserto-de-aquecedor-a-gas/', txt: v(['conserto de aquecedor a gás no Rio', 'conserto do aquecedor a gás', 'conserto de aquecedor a gás de todas as marcas']) });
   if (slug === 'manutencao-de-aquecedor-a-gas' && !tem('/manutencao-para-condominios/')) extras.push({ href: '/manutencao-para-condominios/', txt: 'manutenção para condomínios' });
 }
@@ -162,22 +163,7 @@ const FORM_MARCA = { 'pressurizador-lorenzetti': 'Lorenzetti', 'pressurizador-ko
 </div>
 </section>
 
-{secoes.length > 0 && (
-<section class="secao" style="padding-top:0">
-<div class="env pil" style="gap:var(--sp-9)">
-{secoes.map((s) => (
-  <div class="prosa">
-  <h2 class="t-h2">{s.h2}</h2>
-  {(s.ps || []).map((t) => (<p set:html={t}></p>))}
-  {s.lista && (s.ordenada
-    ? (<ol class="prosa__lista">{s.lista.map((t) => (<li set:html={t}></li>))}</ol>)
-    : (<ul class="prosa__lista">{s.lista.map((t) => (<li set:html={t}></li>))}</ul>))}
-  {(s.depois || []).map((t) => (<p set:html={t}></p>))}
-  </div>
-))}
-</div>
-</section>
-)}
+<SecoesExtras itens={p.secoes} />
 
 {p.temPrecos && (
 <section class="secao secao--alt">
