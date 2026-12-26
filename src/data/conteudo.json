@@ -3285,7 +3285,7 @@
         "nomeCom": "na Barra da Tijuca",
         "nomeDe": "da Barra da Tijuca",
         "rotulo": "Barra da Tijuca",
-        "h1": "Conserto de aquecedor a gás e gasista na Barra da Tijuca",
+        "h1": "Conserto de aquecedor a gás na Barra da Tijuca",
         "resumo": "Conserto, manutenção e instalação de aquecedor a gás na Barra da Tijuca, com visita em até 24 horas. Atendemos apartamentos, casas, coberturas e condomínios.",
         "distancia": "um trajeto direto",
         "h2": "Aquecedor de alta vazão exige mais que uma boa máquina",
@@ -3365,9 +3365,9 @@
         ],
         "ctaTitulo": "Aquecedor com problema na Barra? Fale conosco.",
         "promessa": "Visita técnica em até 24 horas",
-        "atualizado": "2026-12-04",
+        "atualizado": "2026-12-26",
         "gasista": {
-          "h2": "Gasista na Barra da Tijuca",
+          "h2": "Serviços de gás na Barra da Tijuca",
           "p": "Em apartamento reformado, o <a href=\"/gasista-barra-da-tijuca/\">gasista na Barra da Tijuca</a> entra para mudar o ponto de gás da cozinha, ligar o cooktop na bancada nova e fazer o teste de estanqueidade quando o condomínio exige laudo. Também localizamos vazamento com detector e trocamos registro com defeito. O serviço segue a NBR 15526 e os padrões da Naturgy."
         }
       },
@@ -3805,7 +3805,7 @@
         "nomeCom": "na Tijuca",
         "nomeDe": "da Tijuca",
         "rotulo": "Tijuca",
-        "h1": "Conserto de aquecedor a gás e gasista na Tijuca",
+        "h1": "Conserto de aquecedor a gás na Tijuca",
         "resumo": "Conserto, manutenção e instalação de aquecedor a gás na Tijuca, com assistência autorizada Rinnai e visita em até 24 horas.",
         "distancia": "um trajeto direto",
         "h2": "Apartamento sem parede externa: avalie a exaustão antes de trocar o aparelho",
@@ -3883,9 +3883,9 @@
         ],
         "ctaTitulo": "Aquecedor com problema na Tijuca? Fale conosco.",
         "promessa": "Visita técnica em até 24 horas",
-        "atualizado": "2026-12-04",
+        "atualizado": "2026-12-26",
         "gasista": {
-          "h2": "Gasista na Tijuca",
+          "h2": "Serviços de gás na Tijuca",
           "p": "Além do aquecedor, fazemos o serviço de <a href=\"/gasista-tijuca/\">gasista na Tijuca</a> em apartamento, casa e condomínio: teste de estanqueidade com laudo, localização de vazamento com detector, remanejamento de ponto de gás e ligação de fogão e cooktop. Quando o teste aponta perda de pressão, mostramos o trecho com problema e o orçamento do reparo antes de começar."
         }
       },
@@ -3990,10 +3990,10 @@
           }
         ],
         "ctaTitulo": "Aquecedor com defeito em Copacabana? Fale conosco.",
-        "atualizado": "2026-12-04",
+        "atualizado": "2026-12-26",
         "gasista": {
-          "h2": "Gasista em Copacabana",
-          "p": "Como <a href=\"/teste-de-estanqueidade/\">teste de estanqueidade</a>, remanejamento de ponto, troca de registro e ligação de fogão e cooktop são serviços na rede de gás, só devem ser feitos por técnico, com teste no final. Em Copacabana e na Zona Sul fazemos tudo isso em uma visita, com laudo quando o condomínio ou a concessionária exigem. Veja as páginas de <a href=\"/gasista-copacabana/\">gasista em Copacabana</a> e de <a href=\"/gasista-botafogo/\">gasista em Botafogo</a>."
+          "h2": "Serviços de gás em Copacabana",
+          "p": "Teste de estanqueidade, remanejamento de ponto, troca de registro e ligação de fogão e cooktop são serviços na rede de gás e só devem ser feitos por técnico, com teste no final. Para esses serviços, veja a página de <a href=\"/gasista-copacabana/\">gasista em Copacabana</a>: na Zona Sul fazemos tudo em uma visita, com <a href=\"/teste-de-estanqueidade/\">teste de estanqueidade</a> e laudo quando o condomínio ou a concessionária exigem. Em Botafogo, veja o <a href=\"/gasista-botafogo/\">gasista em Botafogo</a>."
         },
         "fotos": {
           "olho": "Serviços recentes",
@@ -5061,11 +5061,11 @@
         ],
         "h2": "Aquecedor Lorenzetti: conserto, revisão e instalação",
         "p1": "Conserto e manutenção de aquecedor Lorenzetti no Rio de Janeiro para problemas como aparelho que não acende, água morna, chama amarela e <a href=\"/blog/aquecedor-apaga-durante-o-banho/\">aquecedor que apaga durante o banho</a>. Atendemos modelos como LZ 750BP, LZ 1600D e LZ 2000, com diagnóstico direcionado para cada aparelho.",
-        "p2": "Fazemos conserto, revisão anual (<a href=\"/manutencao-de-aquecedor-a-gas/\">manutenção de aquecedor a gás</a>), instalação e substituição de aquecedores. Também verificamos a pressão de água, uma causa comum de falha que pode ser confundida com defeito no aparelho quando o sensor de fluxo não consegue acionar.",
+        "p2": "Fazemos conserto, revisão anual (<a href=\"/manutencao-de-aquecedor-a-gas/\">manutenção de aquecedor a gás</a>), instalação e substituição de aquecedores. Também verificamos a pressão de água, uma causa comum de falha que pode ser confundida com defeito no aparelho quando o sensor de fluxo não consegue acionar. Para aquecedores de outras marcas, veja o <a href=\"/conserto-de-aquecedor-a-gas/\">conserto de aquecedor a gás</a> no Rio de Janeiro.",
         "p3": "Nosso atendimento é voltado principalmente à linha a gás. Para aquecedores elétricos de torneira e de ponto da marca, avaliamos o modelo antes de agendar para evitar um reparo que não compense financeiramente.",
         "tituloChecklist": "O atendimento Lorenzetti inclui",
         "checklist": [
-          "Conserto de aquecedor a gás Lorenzetti",
+          "Conserto de aquecedor Lorenzetti",
           "Aparelho que não acende",
           "Água fria ou morna",
           "Chama amarela ou instável",
@@ -5161,7 +5161,7 @@
           }
         ],
         "ctaTitulo": "Aquecedor Lorenzetti com defeito? Fale conosco.",
-        "atualizado": "2026-12-04"
+        "atualizado": "2026-12-26"
       },
       "komeco": {
         "seoTitulo": "Conserto e manutenção de aquecedor Komeco no Rio | TecDaniel's",

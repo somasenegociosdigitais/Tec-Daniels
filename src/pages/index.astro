@@ -52,6 +52,7 @@ const hubs = [
     icone: 'flame', href: '/conserto-de-aquecedor-a-gas/', titulo: 'Aquecedor a gás',
     descricao: 'Conserto, manutenção, instalação e venda, com assistência técnica autorizada e garantia de 90 dias.',
     links: [
+      { label: 'Conserto', href: '/conserto-de-aquecedor-a-gas/' },
       { label: 'Manutenção', href: '/manutencao-de-aquecedor-a-gas/' },
       { label: 'Instalação', href: '/instalacao-de-aquecedor-a-gas/' },
       { label: 'Venda', href: '/venda-de-aquecedor-a-gas/' },
@@ -161,7 +162,7 @@ const areaHref = (a) => paraBairro[a] ? '/aquecedor-a-gas-' + paraBairro[a] + '/
 <div class="pil" style="gap:var(--sp-4);max-width:52ch">
 <p class="olho">Nossos serviços</p>
 <h2 class="t-h2">Tudo para o seu aquecedor a gás e sua rede de gás</h2>
-<p class="t-corpo">Instalação, manutenção e conserto de aquecedores a gás, além dos serviços de gás residencial e para condomínios.</p>
+<p class="t-corpo texto-links">Instalação, manutenção e <a href="/conserto-de-aquecedor-a-gas/">conserto de aquecedor a gás no RJ</a>, além dos serviços de gás residencial e para condomínios.</p>
 </div>
 <div class="grade">
 {hubs.map((h) => (
