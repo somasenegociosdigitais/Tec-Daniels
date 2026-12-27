@@ -239,7 +239,7 @@
         "h1": "Instalação de aquecedor a gás no Rio de Janeiro",
         "resumo": "Instalador de aquecedor a gás no Rio de Janeiro e Grande Rio. O aparelho precisa ser dimensionado de acordo com os pontos de água utilizados ao mesmo tempo. Fazemos a instalação, tubulação, adequação da exaustão, teste de vazamento e regulagem final, seguindo as normas e os padrões exigidos pela Naturgy.",
         "h2": "Aquecedor seguro começa com o dimensionamento correto",
-        "p1": "Antes de instalar, avaliamos quantos pontos de água serão utilizados simultaneamente e qual tipo de gás está disponível. Um aquecedor pequeno pode não atender dois chuveiros ao mesmo tempo; um modelo maior que o necessário significa pagar mais por uma capacidade que não será aproveitada.",
+        "p1": "Como instalador de aquecedor a gás no Rio de Janeiro, começamos pelo dimensionamento. Antes de instalar, avaliamos quantos pontos de água serão utilizados simultaneamente e qual tipo de gás está disponível. Um aquecedor pequeno pode não atender dois chuveiros ao mesmo tempo; um modelo maior que o necessário significa pagar mais por uma capacidade que não será aproveitada.",
         "p2": "Executamos a tubulação de gás e água, fazemos a ligação na pressão correta, instalamos a chaminé (duto de exaustão) no diâmetro pedido pelo fabricante, realizamos o <a href=\"/teste-de-vazamento-de-gas/\">teste de vazamento</a> e regulamos a chama. As medidas por modelo estão no guia <a href=\"/blog/chamine-para-aquecedor/\">chaminé para aquecedor a gás</a>. O serviço segue as normas técnicas e as exigências da Naturgy, incluindo os cuidados necessários para preservar a garantia de fábrica.",
         "p3": "Instalamos aquecedores residenciais e comerciais, de passagem, digitais e para condomínio das marcas Rinnai, Lorenzetti, Komeco, Bosch, Orbis e Rheem. Quando necessário, também fazemos a substituição do aparelho antigo e o <a href=\"/remanejamento-de-ponto-de-gas/\">remanejamento do ponto de gás</a>.",
         "checklist": [
@@ -277,7 +277,7 @@
             "a": "Sim. Trabalhamos com as principais marcas e fazemos a venda com instalação, indicando o modelo dimensionado para o seu consumo."
           }
         ],
-        "atualizado": "2026-12-04",
+        "atualizado": "2026-12-27",
         "secoes": [
           {
             "h2": "Por que chamar um instalador de aquecedor a gás",
@@ -296,11 +296,11 @@
         ]
       },
       "teste-de-estanqueidade": {
-        "seoTitulo": "Teste de estanqueidade de gás no Rio | TecDaniel's",
-        "seoDescricao": "Teste de estanqueidade de gás no Rio com manômetro calibrado e laudo assinado para a concessionária ou o condomínio. Se reprovar, orçamos o reparo na hora.",
+        "seoTitulo": "Teste de estanqueidade de gás em apartamento no RJ | TecDaniel's",
+        "seoDescricao": "Teste de estanqueidade de gás em apartamento e condomínio no RJ, com manômetro calibrado e laudo para a concessionária ou o condomínio. Se reprovar, orçamos o reparo na hora.",
         "rotulo": "Teste de estanqueidade",
         "curto": "Laudo aceito pela concessionária e pela administradora.",
-        "h1": "Teste de estanqueidade de gás no Rio de Janeiro",
+        "h1": "Teste de estanqueidade de gás em apartamento e condomínio no Rio de Janeiro",
         "resumo": "Teste e laudo de estanqueidade da tubulação de gás para residências, condomínios e estabelecimentos comerciais, conforme os padrões exigidos pela concessionária.",
         "h2": "Teste de estanqueidade com laudo e resultado documentado",
         "p1": "O teste de estanqueidade verifica se a tubulação de gás mantém a pressão sem apresentar perda. É o procedimento usado para identificar falhas de vedação na rede e pode ser solicitado pela concessionária, administradora do condomínio ou em uma vistoria de imóvel.",
@@ -329,6 +329,10 @@
             "a": "É o teste que verifica se a tubulação de gás mantém a pressão sem perda, ajudando a identificar vazamentos ou falhas de vedação. O resultado é registrado em laudo."
           },
           {
+            "q": "Teste de estanqueidade de gás em apartamento: quando é preciso?",
+            "a": "Quando o condomínio ou a concessionária pedem o laudo, depois de obra ou reforma na rede de gás, na troca ou mudança de ponto de um aparelho, quando há cheiro de gás e em vistoria para venda ou locação do imóvel."
+          },
+          {
             "q": "Quanto tempo demora e o que recebo no final?",
             "a": "O teste é realizado durante a visita e, ao final, você recebe o laudo assinado com os registros da pressão inicial e final."
           },
@@ -353,7 +357,7 @@
             "a": "Sim. Fazemos o teste e o laudo na vistoria para venda ou locação, em apartamento, casa ou ponto comercial."
           }
         ],
-        "atualizado": "2026-12-03",
+        "atualizado": "2026-12-27",
         "secoes": [
           {
             "h2": "Quando o teste de estanqueidade é pedido?",
@@ -1835,14 +1839,14 @@
         ]
       },
       "instalacao-de-gas-encanado": {
-        "seoTitulo": "Instalação de gás encanado no Rio de Janeiro | TecDaniel's",
+        "seoTitulo": "Instalação de gás encanado no RJ: apartamento e casa | TecDaniel's",
         "seoDescricao": "Instalação de gás encanado em apartamento e casa no Rio: tubulação interna, ligação de fogão e aquecedor, conversão e teste de estanqueidade com laudo.",
         "rotulo": "Instalação de gás encanado",
         "curto": "Rede interna, ligação dos aparelhos e laudo.",
         "h1": "Instalação de gás encanado no Rio de Janeiro",
         "resumo": "Instalação da rede interna de gás encanado em apartamento, casa e condomínio: tubulação do medidor até os pontos, ligação de fogão e aquecedor, conversão dos aparelhos e teste de estanqueidade com laudo.",
         "h2": "Do medidor até o fogão e o aquecedor: a parte da instalação que cabe ao gasista",
-        "p1": "A instalação de gás encanado tem duas partes. O fornecimento do gás e o medidor são da concessionária, que no Rio de Janeiro é a Naturgy. A rede interna, do medidor até o fogão e o aquecedor, é feita por um técnico <a href=\"/gasista/\">gasista</a>. É essa parte que a TecDaniel's executa, seguindo a NBR 15526 e os padrões da Naturgy.",
+        "p1": "Fazemos a instalação de gás encanado no RJ em apartamento, casa e condomínio. A instalação de gás encanado tem duas partes. O fornecimento do gás e o medidor são da concessionária, que no Rio de Janeiro é a Naturgy. A rede interna, do medidor até o fogão e o aquecedor, é feita por um técnico <a href=\"/gasista/\">gasista</a>. É essa parte que a TecDaniel's executa, seguindo a NBR 15526 e os padrões da Naturgy.",
         "p2": "Instalamos a tubulação de gás em cobre, embutida ou aparente, criamos os pontos de fogão, cooktop, forno e aquecedor e colocamos um registro para cada aparelho. Depois fazemos a <a href=\"/instalacao-de-fogao-e-cooktop/\">ligação do fogão e do cooktop</a>, com mangueira e registro adequados ao gás de rua, e a ligação do aquecedor a gás.",
         "p3": "Se o fogão veio regulado para botijão, fazemos a <a href=\"/conversao-de-fogao/\">conversão para gás natural</a>, trocando os injetores e regulando a chama. Toda instalação termina com <a href=\"/teste-de-estanqueidade/\">teste de estanqueidade</a> e laudo do serviço executado, que pode ser pedido pela concessionária ou pela administradora do condomínio. Atendemos residências, condomínios e pontos comerciais no Rio, Grande Rio e Baixada Fluminense.",
         "p4": "Gasista por bairro: <a href=\"/gasista-tijuca/\">Tijuca</a>, <a href=\"/gasista-copacabana/\">Copacabana</a>, <a href=\"/gasista-botafogo/\">Botafogo</a>, <a href=\"/gasista-barra-da-tijuca/\">Barra da Tijuca</a> e <a href=\"/gasista-recreio/\">Recreio</a>.",
@@ -1903,7 +1907,7 @@
             "a": "Sim. O serviço tem 90 dias de garantia."
           }
         ],
-        "atualizado": "2026-12-02",
+        "atualizado": "2026-12-27",
         "secoes": [
           {
             "h2": "Como é feita a instalação de gás encanado, passo a passo?",
@@ -4943,7 +4947,7 @@
           "Peças originais",
           "Visita em até 24 horas"
         ],
-        "h2": "Assistência Rinnai autorizada, com peça original",
+        "h2": "Conserto de aquecedor Rinnai com assistência autorizada e peça original",
         "p1": "Conserto e manutenção de aquecedor Rinnai no Rio de Janeiro, com assistência técnica autorizada Rinnai, para quem precisa consertar, revisar ou instalar um aquecedor da marca. Trabalhamos conforme os procedimentos do fabricante e utilizamos peças originais, ajudando a preservar a garantia do aparelho.",
         "p2": "Atendemos problemas como aquecedor que não acende, <a href=\"/aquecedor-nao-esquenta-a-agua/\">água fria</a>, temperatura oscilando, <a href=\"/blog/erro-11-rinnai/#tabela\">código de erro no display</a>, chama instável e <a href=\"/blog/aquecedor-apaga-durante-o-banho/\">aquecedor que desarma no meio do banho</a>. Também fazemos revisão anual (<a href=\"/manutencao-de-aquecedor-a-gas/\">manutenção de aquecedor a gás</a>), instalação de <a href=\"/venda-de-aquecedor-a-gas/\">aparelho novo</a> com dimensionamento e conversão entre botijão e gás encanado.",
         "p3": "Ainda vai comprar? Antes de escolher o modelo, avaliamos quantos pontos de água podem funcionar ao mesmo tempo. Um aparelho de 15 litros não atende dois chuveiros simultaneamente, enquanto um de 35 litros pode ser desnecessário para um apartamento pequeno.",
@@ -5045,7 +5049,7 @@
           }
         ],
         "ctaTitulo": "Aquecedor Rinnai com problema? Fale com a autorizada.",
-        "atualizado": "2026-12-25"
+        "atualizado": "2026-12-27"
       },
       "lorenzetti": {
         "seoTitulo": "Conserto e manutenção de aquecedor Lorenzetti no Rio | TecDaniel's",
@@ -5161,7 +5165,7 @@
           }
         ],
         "ctaTitulo": "Aquecedor Lorenzetti com defeito? Fale conosco.",
-        "atualizado": "2026-12-26"
+        "atualizado": "2026-12-27"
       },
       "komeco": {
         "seoTitulo": "Conserto e manutenção de aquecedor Komeco no Rio | TecDaniel's",
@@ -5270,10 +5274,22 @@
           {
             "q": "Aquecedor Komeco é bom e vale a pena?",
             "a": "É uma linha intermediária que pode atender bem quando o modelo é corretamente dimensionado e instalado. A manutenção periódica também influencia diretamente o funcionamento."
+          },
+          {
+            "q": "O que significam os erros E2 e E3 no aquecedor Komeco?",
+            "a": "No manual do Komeco KO 26D Home, E2 indica que a chama apagou durante o uso e E3 indica superaquecimento, com a água acima de 80 ºC. Os códigos variam entre modelos: confira no manual do seu aparelho e chame o técnico se o código voltar."
+          },
+          {
+            "q": "Qual chaminé usar no aquecedor Komeco?",
+            "a": "A do diâmetro da saída do aparelho, informado no manual. Nos manuais da Komeco: 60 mm na linha Decor (KO 16 e KO 21, com adaptador para 80 mm), 80 mm no KO 26D Home, 90 mm no KO 07M BP Slim e 110 mm no KO 15M Slim."
+          },
+          {
+            "q": "Meu Komeco liga e desliga no meio do banho. O que pode ser?",
+            "a": "As causas mais comuns são vazão de água baixa, pressão de gás fora da faixa, exaustão obstruída ou o sensor de superaquecimento atuando. Quando há pressurizador, ele também precisa ser conferido. Avaliamos o aquecedor e o pressurizador no mesmo atendimento."
           }
         ],
         "ctaTitulo": "Aquecedor ou pressurizador Komeco? Fale conosco.",
-        "atualizado": "2026-12-04"
+        "atualizado": "2026-12-27"
       },
       "rheem": {
         "seoTitulo": "Assistência técnica Rheem no Rio de Janeiro | TecDaniel's",

@@ -1,6 +1,27 @@
 // Fotos de serviço executado por página. Só as páginas que têm foto real
 // aparecem com a seção; as outras seguem sem ela.
 export const FOTOS_POR_PAGINA = {
+  'assistencia-tecnica-komeco': {
+    olho: 'Atendimentos Komeco',
+    titulo: 'Aquecedores Komeco instalados pela nossa equipe',
+    intro: 'Fotos de atendimentos nossos com aquecedores Komeco, inclusive com pressurizador na mesma instalação.',
+    itens: [
+      { src: '/assets/obras/aquecedor-komeco-digital-pressurizador-instalado.webp', alt: 'Aquecedor a gás Komeco digital instalado, com pressurizador ligado logo abaixo', legenda: 'Komeco digital com pressurizador, no lugar de um Cosmopolita antigo', retrato: true },
+      { src: '/assets/obras/troca-aquecedor-komeco-instalado.webp', alt: 'Aquecedor a gás Komeco instalado no lugar de um aparelho antigo, com duto de exaustão e ligações de água e gás', legenda: 'Komeco no lugar de um aquecedor antigo', retrato: true },
+      { src: '/assets/obras/aquecedor-komeco-slim-instalado.webp', alt: 'Aquecedor a gás Komeco Slim KO 07M BP instalado, com registro de gás e ligações de água', legenda: 'Komeco Slim, com registro identificado', retrato: true },
+      { src: '/assets/obras/aquecedor-komeco-area-externa-instalado.webp', alt: 'Aquecedor a gás Komeco instalado em área externa, com ligações de água e gás aparentes', legenda: 'Komeco em área externa', retrato: true },
+    ],
+  },
+  'assistencia-tecnica-lorenzetti': {
+    olho: 'Atendimentos Lorenzetti',
+    titulo: 'Aquecedores Lorenzetti atendidos pela nossa equipe',
+    intro: 'Fotos de atendimentos nossos com aquecedores Lorenzetti.',
+    itens: [
+      { src: '/assets/obras/aquecedor-lorenzetti-lz750bp-novo-instalado.webp', alt: 'Aquecedor a gás Lorenzetti LZ 750 BP novo instalado, no lugar de um aparelho com fuligem', legenda: 'LZ 750 BP novo, no lugar de um com fuligem', retrato: true },
+      { src: '/assets/obras/aquecedor-lorenzetti-lz1600de-instalado.webp', alt: 'Aquecedor a gás Lorenzetti LZ 1600DE instalado em área de serviço, com exaustão pelo teto', legenda: 'Lorenzetti LZ 1600DE com exaustão pelo teto', retrato: true },
+      { src: '/assets/obras/aquecedor-lorenzetti-lz1600n-banheiro-instalado.webp', alt: 'Aquecedor a gás Lorenzetti LZ 1600N instalado em banheiro, com ligações de água e gás', legenda: 'Lorenzetti LZ 1600N em banheiro', retrato: true },
+    ],
+  },
   'instalacao-de-aquecedor-a-gas': {
     olho: 'Instalações executadas',
     titulo: 'Aparelho instalado, exaustão feita e ligação testada',

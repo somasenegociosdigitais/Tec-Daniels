@@ -10,6 +10,8 @@ import Faq from '../components/Faq.astro';
 import { NEGOCIO } from '../data/site.js';
 import conteudo from '../data/conteudo.json';
 import FormContato from '../components/FormContato.astro';
+import FotosObra from '../components/FotosObra.astro';
+import { FOTOS_POR_PAGINA } from '../data/fotos.js';
 
 const { slug } = Astro.props;
 const { MARCAS, RELACIONADAS, ICONES } = conteudo.marca;
@@ -37,6 +39,7 @@ const relacionados = (RELACIONADAS[slug] || []).map((k) => ({
 }));
 const textoMarca = [m.p1, m.p2, m.p3].join(' ');
 const temM = (h) => textoMarca.includes('href="' + h + '"');
+const fotos = FOTOS_POR_PAGINA['assistencia-tecnica-' + slug];
 ---
 <Base
   titulo={m.seoTitulo || m.h1 + " | TecDaniel's"}
@@ -148,6 +151,19 @@ const temM = (h) => textoMarca.includes('href="' + h + '"');
 </div>
 </div>
 </section>
+
+{fotos && (
+<section class="secao secao--alt" style="border-bottom:var(--bw-hair) solid var(--border-hairline)">
+<div class="env pil" style="gap:var(--sp-7)">
+<div class="pil" style="gap:var(--sp-4);max-width:56ch">
+<p class="olho">{fotos.olho}</p>
+<h2 class="t-h2">{fotos.titulo}</h2>
+<p class="t-corpo">{fotos.intro}</p>
+</div>
+<FotosObra itens={fotos.itens} />
+</div>
+</section>
+)}
 
 {slug === 'rinnai' && (
 <section class="secao secao--curta" style="border-top:var(--bw-hair) solid var(--border-hairline)">
