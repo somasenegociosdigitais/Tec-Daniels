@@ -52,7 +52,7 @@ const { privacidadeHref = '/politica-de-privacidade/' } = Astro.props;
     return r;
   };
   const gravarPlanilha = (dados) => {
-    const corpo = JSON.stringify(Object.assign({ k: 'td' }, dados));
+    const corpo = JSON.stringify(Object.assign({ k: 'td', canal: window.canalVisita || 'Direto' }, dados));
     try {
       if (navigator.sendBeacon && navigator.sendBeacon(planilha, new Blob([corpo], { type: 'text/plain' }))) return;
     } catch (_) {}

@@ -172,6 +172,24 @@ const jsonld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graf
 <link rel="alternate" type="application/rss+xml" title="Blog TecDaniel's" href="/rss.xml">
 <script type="application/ld+json" set:html={jsonld}></script>
 <script is:inline>
+/* Canal do contato: de onde a pessoa chegou (Google orgânico, Ads, Perfil da Empresa, IA). Guardado por 30 dias. */
+window.canalVisita = (function () {
+  try {
+    var q = new URLSearchParams(location.search), r = document.referrer || "", c = "";
+    var med = (q.get("utm_medium") || "").toLowerCase(), src = (q.get("utm_source") || "").toLowerCase();
+    var ia = /chatgpt|openai|perplexity|gemini\.google|copilot|claude\.ai/;
+    if (q.get("gclid") || q.get("gbraid") || q.get("wbraid") || /cpc|ppc|paid/.test(med)) c = "Google Ads";
+    else if (src === "gmn" || location.pathname.indexOf("/gmn") === 0) c = "Perfil da Empresa (GMN)";
+    else if (ia.test(src) || ia.test(r)) c = "IA: " + (src || r.split("/")[2]);
+    else if (src) c = "utm: " + src + (med ? " / " + med : "");
+    else if (r && r.indexOf(location.host) < 0) c = /\.google\./.test(r) ? "Google orgânico" : /bing\.|duckduckgo|yahoo/.test(r) ? "Busca orgânica (outros)" : "Site: " + r.split("/")[2];
+    if (c) localStorage.setItem("canal", JSON.stringify({ c: c, t: Date.now() }));
+    else { var s = JSON.parse(localStorage.getItem("canal") || "null"); if (s && Date.now() - s.t < 2592e6) c = s.c; }
+    return c || "Direto";
+  } catch (x) { return "Direto"; }
+})();
+</script>
+<script is:inline>
 /* GTM adiado: carrega na primeira interação (rolagem, toque, clique, tecla) ou
    após 6 segundos, o que vier primeiro. Tira o JavaScript de terceiro do caminho
    do primeiro desenho da página. O dataLayer existe desde já, então evento
