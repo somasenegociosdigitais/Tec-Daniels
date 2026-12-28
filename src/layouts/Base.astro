@@ -179,7 +179,7 @@ window.canalVisita = (function () {
     var med = (q.get("utm_medium") || "").toLowerCase(), src = (q.get("utm_source") || "").toLowerCase();
     var ia = /chatgpt|openai|perplexity|gemini\.google|copilot|claude\.ai/;
     if (q.get("gclid") || q.get("gbraid") || q.get("wbraid") || /cpc|ppc|paid/.test(med)) c = "Google Ads";
-    else if (src === "gmn" || location.pathname.indexOf("/gmn") === 0) c = "Perfil da Empresa (GMN)";
+    else if (src === "gmn" || (q.get("utm_campaign") || "").toLowerCase() === "gmn" || location.pathname.indexOf("/gmn") === 0) c = "Perfil da Empresa (GMN)";
     else if (ia.test(src) || ia.test(r)) c = "IA: " + (src || r.split("/")[2]);
     else if (src) c = "utm: " + src + (med ? " / " + med : "");
     else if (r && r.indexOf(location.host) < 0) c = /\.google\./.test(r) ? "Google orgânico" : /bing\.|duckduckgo|yahoo/.test(r) ? "Busca orgânica (outros)" : "Site: " + r.split("/")[2];
