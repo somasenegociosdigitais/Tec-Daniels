@@ -115,7 +115,7 @@ export const ARTIGOS = [
     resumo: 'O passo a passo para agir com segurança, as causas mais comuns do vazamento de gás e o que fazer antes de abrir o registro de novo.',
     imagem: '/assets/obras/rede-de-gas-tubulacao-registro.webp',
     publicado: '2026-10-20',
-    atualizado: '2026-12-09',
+    atualizado: '2026-12-31',
     leitura: '5 min de leitura',
     sumario: [
       { id: 'o-que-fazer', nome: 'O que fazer agora' },
